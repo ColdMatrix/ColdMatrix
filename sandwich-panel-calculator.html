@@ -316,6 +316,15 @@ select {
     .wall-shared-row input { pointer-events:auto !important; cursor:pointer; }
     .btn-calc { width:88%; max-width:620px; margin-left:auto; margin-right:auto; }
     @media (max-width:520px) { .wall-dimension-row { grid-template-columns:28% minmax(0,1fr); gap:8px; } .wall-dimension-row input { padding:9px; } .btn-calc { width:88%; } }
+    
+.btn-row-fixed { 
+    display: flex; 
+    gap: 12px; 
+    margin-top: 24px; 
+    align-items: stretch; 
+    padding: 0 15px !important; /* Adds the breathing room from the edges */
+    box-sizing: border-box !important; 
+}
 
 </style>
 </head>
@@ -341,15 +350,6 @@ select {
 
     <h1>❄️ <span>Cold Matrix</span> Sandwich Panel BOQ &amp; Fabrication Calculator</h1>
     
-    <div class="cm-byline-wrapper">
-      <div class="cm-byline-avatar">WA</div>
-      <div class="cm-byline-content">
-        <a href="https://coldmatrixtools.com/author.html" class="cm-byline-name">Waseem Akhtar</a>
-        <div class="cm-byline-role">Founder & CEO, Cold Matrix Advanced Solutions</div>
-        <div class="cm-byline-date">✍️ Reviewed & Updated: October 31, 2026</div>
-      </div>
-    </div>
-
     <p class="subtitle">Calculate sandwich panel requirements, wall and roof quantities, panel sizes, doors, material costs and fabrication BOQs for cold storage projects and all types of prefabricated construction.</p>
 
     <div class="share-tool-card">
@@ -716,6 +716,7 @@ select {
 </div>
 <!-- ===== END PROFESSIONAL BOQ RESULTS ===== -->
 
+
       <div style="font-weight:700; margin-top:22px; color:#FFFFFF; font-size:0.98rem; font-family:'Oswald',sans-serif; letter-spacing:0.5px; text-transform:uppercase;">💎 Take Your Panel Calculation</div>
       <div class="action-buttons">
         <button class="action-btn whatsapp-action" onclick="shareWhatsAppSummary()"><i class="fa-brands fa-whatsapp"></i> WhatsApp</button>
@@ -736,6 +737,31 @@ select {
         <span style="word-break:break-all;">contact@coldmatrixtools.com</span>
       </div>
     </div>
+
+<div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:4px; background:rgba(15, 22, 30, 0.85); border:1px solid rgba(212, 175, 55, 0.4); border-radius:50px; padding:6px 14px; margin:15px auto; width:94%; max-width:700px; box-sizing:border-box; font-family:'Inter', sans-serif; font-size:0.7rem; color:#C8CDD4;">
+  <span>✍️ By <a href="author.html" style="color:#FFD700; font-weight:700; text-decoration:none;">Waseem Akhtar</a></span>
+  <span style="color:#555; font-size:0.5rem; margin:0 4px;">●</span>
+  <span>CEO, <strong style="color:#fff; font-weight:600;">Cold Matrix Advanced Solutions</strong></span>
+  <span style="color:#555; font-size:0.5rem; margin:0 4px;">●</span>
+  <span>Reviewed & Updated: <span id="cm-slim-date"></span></span>
+</div>
+
+<script>
+  document.getElementById('cm-slim-date').innerText = new Date().toLocaleDateString('en-US', {month:'short', day:'numeric', year:'numeric'});
+</script>
+
+
+<script>
+  (function() {
+    var d = new Date();
+    var months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    var dateStr = months[d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear();
+    var el = document.getElementById('cm-slim-date');
+    if (el) el.textContent = dateStr;
+  })();
+</script>
+<!-- ===== END SLIM BYLINE ===== -->
+
 
     <!-- PAKISTANI / GLOBAL BLOCK -->
     <div class="edu-section">
@@ -791,6 +817,7 @@ select {
         <span>📍 Factory/H.Q: Karachi, Pakistan</span>
       </div>
     </div>
+
 
     <!-- COMPLETE GUIDE -->
     <div class="edu-section">
