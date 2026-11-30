@@ -458,41 +458,6 @@ h2 { margin-bottom: 24px !important; }
 h3 { margin-bottom: 16px !important; }
 </style>
 
-<div class="cm-byline-wrapper">
-  <div class="cm-byline-avatar">WA</div>
-  <div class="cm-byline-content">
-    <a href="https://coldmatrixtools.com/author.html" class="cm-byline-name">Waseem Akhtar</a>
-    <div class="cm-byline-role">Founder & CEO, Cold Matrix Advanced Solutions</div>
-    <div class="cm-byline-date">✍️ Reviewed & Updated: <span id="cm-byline-current-date"></span></div>
-  </div>
-</div>
-
-<script>
-  (function() {
-    var d = new Date();
-    var months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-    var dateStr = months[d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear();
-    var el = document.getElementById('cm-byline-current-date');
-    if (el) el.textContent = dateStr;
-  })();
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "author": {
-    "@type": "Person",
-    "name": "Waseem Akhtar",
-    "url": "https://coldmatrixtools.com/author.html",
-    "jobTitle": "Founder & CEO",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Cold Matrix Advanced Solutions"
-    }
-  }
-}
-</script>
 <!-- ========================================== -->
 <!-- END COLDMATRIX PREMIUM BYLINE BLOCK        -->
 <!-- ========================================== -->
@@ -708,6 +673,19 @@ h3 { margin-bottom: 16px !important; }
 <a href="https://wa.me/923333228470?text=Hi%2C%20I%27m%20interested%20in%20your%20products%20and%20services." class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
     <i class="fa-brands fa-whatsapp"></i>
 </a>
+
+<div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:4px; background:rgba(15, 22, 30, 0.85); border:1px solid rgba(212, 175, 55, 0.4); border-radius:50px; padding:6px 14px; margin:15px auto; width:94%; max-width:700px; box-sizing:border-box; font-family:'Inter', sans-serif; font-size:0.7rem; color:#C8CDD4;">
+  <span>✍️ By <a href="author.html" style="color:#FFD700; font-weight:700; text-decoration:none;">Waseem Akhtar</a></span>
+  <span style="color:#555; font-size:0.5rem; margin:0 4px;">●</span>
+  <span>CEO, <strong style="color:#fff; font-weight:600;">Cold Matrix Advanced Solutions</strong></span>
+  <span style="color:#555; font-size:0.5rem; margin:0 4px;">●</span>
+  <span>Reviewed & Updated: <span id="cm-slim-date"></span></span>
+</div>
+
+<script>
+  document.getElementById('cm-slim-date').innerText = new Date().toLocaleDateString('en-US', {month:'short', day:'numeric', year:'numeric'});
+</script>
+  
 
 <footer>
     <div class="container" style="padding: 0 20px;">

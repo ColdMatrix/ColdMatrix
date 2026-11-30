@@ -476,41 +476,6 @@ h2 { margin-bottom: 24px !important; }
 h3 { margin-bottom: 16px !important; }
 </style>
 
-<div class="cm-byline-wrapper">
-  <div class="cm-byline-avatar">WA</div>
-  <div class="cm-byline-content">
-    <a href="https://coldmatrixtools.com/author.html" class="cm-byline-name">Waseem Akhtar</a>
-    <div class="cm-byline-role">Founder & CEO, Cold Matrix Advanced Solutions</div>
-    <div class="cm-byline-date">✍️ Reviewed & Updated: <span id="cm-byline-current-date"></span></div>
-  </div>
-</div>
-
-<script>
-  (function() {
-    var d = new Date();
-    var months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-    var dateStr = months[d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear();
-    var el = document.getElementById('cm-byline-current-date');
-    if (el) el.textContent = dateStr;
-  })();
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "author": {
-    "@type": "Person",
-    "name": "Waseem Akhtar",
-    "url": "https://coldmatrixtools.com/author.html",
-    "jobTitle": "Founder & CEO",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Cold Matrix Advanced Solutions"
-    }
-  }
-}
-</script>
 <!-- ========================================== -->
 <!-- END COLDMATRIX PREMIUM BYLINE BLOCK        -->
 <!-- ========================================== -->
@@ -730,20 +695,50 @@ h3 { margin-bottom: 16px !important; }
     </div>
   </div>
 
-<footer>
-    <div style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap; margin-bottom:10px;">
-    <p style="color:#C3CBD4; font-size:0.85rem; margin-bottom:6px;">📧 <a href="mailto:contact@coldmatrixtools.com" style="color:#FFD700; text-decoration:none; font-weight:600;">contact@coldmatrixtools.com</a></p>
-<p style="color:#C3CBD4; font-size:0.85rem; margin-bottom:8px; line-height:1.6;">📍 <strong style="color:#FFD700;">Cold Matrix Advanced Solutions</strong><br>Main Shahra-e-Faisal, Karachi, Sindh, Pakistan</p>
-        <a href="privacy-policy.html" style="color:#4FC3F7; text-decoration:underline; font-weight:600; font-size:0.85rem;">Privacy Policy</a>
-        <a href="privacy-policy.html#ccpa" style="color:#FFD700; text-decoration:underline; font-weight:700; font-size:0.85rem;">Do Not Sell My Info</a>
-        <a href="#" onclick="resetCookieConsent(); return false;" style="color:#FFD700; text-decoration:underline; font-weight:700; font-size:0.85rem;">Cookie Settings</a>
-        <a href="terms-of-use.html" style="color:#4FC3F7; text-decoration:underline; font-weight:600; font-size:0.85rem;">Terms of Use</a>
-        <a href="cookie-policy.html" style="color:#4FC3F7; text-decoration:underline; font-weight:600; font-size:0.85rem;">Cookie Policy</a>
-        <a href="security.html" style="color:#4FC3F7; text-decoration:underline; font-weight:600; font-size:0.85rem;">Security</a>
-        <a href="author.html" style="color:#FFD700; text-decoration:underline; font-weight:700; font-size:0.85rem;">Author</a>
+<div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:4px; background:rgba(15, 22, 30, 0.85); border:1px solid rgba(212, 175, 55, 0.4); border-radius:50px; padding:6px 14px; margin:15px auto; width:94%; max-width:700px; box-sizing:border-box; font-family:'Inter', sans-serif; font-size:0.7rem; color:#C8CDD4;">
+  <span>✍️ By <a href="author.html" style="color:#FFD700; font-weight:700; text-decoration:none;">Waseem Akhtar</a></span>
+  <span style="color:#555; font-size:0.5rem; margin:0 4px;">●</span>
+  <span>CEO, <strong style="color:#fff; font-weight:600;">Cold Matrix Advanced Solutions</strong></span>
+  <span style="color:#555; font-size:0.5rem; margin:0 4px;">●</span>
+  <span>Reviewed & Updated: <span id="cm-slim-date"></span></span>
+</div>
+
+<script>
+  document.getElementById('cm-slim-date').innerText = new Date().toLocaleDateString('en-US', {month:'short', day:'numeric', year:'numeric'});
+</script>
+
+<!-- FOOTER -->
+<footer style="background: #0A192F; color: #C3CBD4; padding: 40px 20px 30px; border-top: 2px solid #D4AF37; text-align: center; font-family: 'Inter', sans-serif; margin-top: 40px;">
+  <div style="max-width: 900px; margin: 0 auto;">
+    
+    <div style="margin-bottom: 25px;">
+      <p style="color: #EAEDF0; font-size: 1rem; font-weight: 700; margin-bottom: 10px;">❄️ <strong style="color: #FFD700;">ColdMatrix — Your 24/7 Business Companion</strong></p>
+      <p style="color: #C3CBD4; font-size: 0.85rem; margin-bottom: 8px;">📧 <a href="mailto:contact@coldmatrixtools.com" style="color: #FFD700; text-decoration: none; font-weight: 600;">contact@coldmatrixtools.com</a></p>
+      <p style="color: #C3CBD4; font-size: 0.85rem; margin-bottom: 12px; line-height: 1.6;">📍 <strong style="color: #FFD700;">Cold Matrix Advanced Solutions</strong><br>Main Shahra-e-Faisal, Karachi, Sindh, Pakistan</p>
+      <p style="color: #C3CBD4; font-size: 0.85rem; margin-bottom: 0;">
+        📞 <strong style="color: #FFFFFF;">Call / WhatsApp:</strong>
+        <a href="tel:+923333228470" style="color: #FFD700; text-decoration: none; font-weight: 600; margin-left: 5px;">+92 333 3228470</a>
+        <a href="https://wa.me/923333228470" target="_blank" style="margin-left: 8px; color: #25D366; text-decoration: none; font-size: 1.2rem;" title="Chat on WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+      </p>
     </div>
-    <p style="color:#ccc; font-size:0.8rem;">Powered by <a href="index.html" style="color:#FFD700; text-decoration:none; font-weight:600;">ColdMatrix</a> — Free tools for everyone.</p>
+
+    <!-- Legal Links Row -->
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-bottom: 25px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1);">
+      <a href="privacy-policy.html" style="color: #FFD700; text-decoration: underline; font-size: 0.8rem; font-weight: 600;">Privacy Policy</a>
+      <a href="privacy-policy.html#ccpa" style="color: #FFD700; text-decoration: underline; font-size: 0.8rem; font-weight: 600;">Do Not Sell My Info</a>
+      <a href="#" onclick="resetCookieConsent(); return false;" style="color: #FFD700; text-decoration: underline; font-size: 0.8rem; font-weight: 600;">Cookie Settings</a>
+      <a href="terms-of-use.html" style="color: #FFD700; text-decoration: underline; font-size: 0.8rem; font-weight: 600;">Terms of Use</a>
+      <a href="cookie-policy.html" style="color: #FFD700; text-decoration: underline; font-size: 0.8rem; font-weight: 600;">Cookie Policy</a>
+      <a href="security.html" style="color: #FFD700; text-decoration: underline; font-size: 0.8rem; font-weight: 600;">Security</a>
+      <a href="author.html" style="color: #FFD700; text-decoration: underline; font-size: 0.8rem; font-weight: 600;">Author</a>
+    </div>
+
+    <p style="color: #8B98A5; font-size: 0.75rem; margin: 0;">Powered by <a href="index.html" style="color: #FFD700; text-decoration: none; font-weight: 600;">ColdMatrix</a> — Free tools for everyone.</p>
+  </div>
 </footer>
+
   <a href="https://wa.me/923333228470" class="whatsapp-float" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
 
   <script>
