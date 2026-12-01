@@ -856,17 +856,13 @@ h3 { margin-bottom: 16px !important; }
     <i class="fa-brands fa-whatsapp"></i>
 </a>
 
-<div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:4px; background:rgba(15, 22, 30, 0.85); border:1px solid rgba(212, 175, 55, 0.4); border-radius:50px; padding:6px 14px; margin:15px auto; width:94%; max-width:700px; box-sizing:border-box; font-family:'Inter', sans-serif; font-size:0.7rem; color:#C8CDD4;">
-  <span>✍️ By <a href="author.html" style="color:#FFD700; font-weight:700; text-decoration:none;">Waseem Akhtar</a></span>
-  <span style="color:#555; font-size:0.5rem; margin:0 4px;">●</span>
-  <span>CEO, <strong style="color:#fff; font-weight:600;">Cold Matrix Advanced Solutions</strong></span>
-  <span style="color:#555; font-size:0.5rem; margin:0 4px;">●</span>
-  <span>Reviewed & Updated: <span id="cm-slim-date"></span></span>
-</div>
 
-<script>
-  document.getElementById('cm-slim-date').innerText = new Date().toLocaleDateString('en-US', {month:'short', day:'numeric', year:'numeric'});
-</script>
+<!-- ColdMatrix standard author capsule -->
+<div class="cm-byline-standard" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 10px;background:rgba(15,22,30,.92);border:1px solid rgba(212,175,55,.55);border-radius:999px;padding:8px 16px;margin:24px auto 18px;width:calc(100% - 24px);max-width:700px;box-sizing:border-box;font-family:Inter,Arial,sans-serif;font-size:.76rem;line-height:1.45;color:#C8CDD4;text-align:center;">
+<span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,#FFD700,#D4AF37);color:#10151C;font-weight:800;font-size:.72rem;flex:0 0 26px;">WA</span>
+<span>By <a href="https://coldmatrixtools.com/author.html" style="color:#FFD700;font-weight:800;text-decoration:none;">Waseem Akhtar</a></span> <span aria-hidden="true" style="color:#8B98A5;">•</span> <span>Founder &amp; CEO, <strong style="color:#FFFFFF;font-weight:650;">Cold Matrix Advanced Solutions</strong></span> <span aria-hidden="true" style="color:#8B98A5;">•</span> <span>Reviewed &amp; Updated: <time class="cm-byline-date" datetime=""></time></span>
+</div>
+<script>(function(){var el=document.currentScript.previousElementSibling.querySelector('time.cm-byline-date');if(el){var d=new Date();el.dateTime=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');el.textContent=d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});}})();</script>
 
 <footer style="background:rgba(10,15,20,0.9); border-top:2px solid #D4AF37; padding:30px 20px; margin-top:50px; text-align:center;">
     <div style="margin-bottom:15px;">
