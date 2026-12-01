@@ -574,6 +574,13 @@ html body .tools-grid .tool-card .tool-status {
 
 
 }
+/* Fix for smooth animations without breaking the pulse */
+.ticker {
+    will-change: transform !important;
+}
+.tool-status, .cat-status {
+    will-change: opacity !important;
+}
 </style>
 
 <style>
