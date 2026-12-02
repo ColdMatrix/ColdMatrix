@@ -571,7 +571,25 @@ html body .tools-grid .tool-card .tool-status {
 html body .tools-grid .tool-card .tool-status {
   animation: cmGoldenLiveBlink 0.8s ease-in-out infinite !important;
 }
+/* 1. Force the video container to hold its exact space */
+.cm-video-frame {
+    aspect-ratio: 16 / 9 !important;
+    width: 100% !important;
+    height: auto !important;
+    position: relative !important;
+    display: block !important;
+    background: #080512 !important;
+}
 
+/* 2. Fix the circular dependency: make the video fill the frame absolutely */
+.cm-video-frame video {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+}
 
 </style>
 
