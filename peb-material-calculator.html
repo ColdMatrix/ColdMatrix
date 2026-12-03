@@ -547,6 +547,22 @@
       margin-bottom: 15px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 15px;
     }
     footer .legal-links a { text-decoration: underline; font-weight: 700; font-size: 0.85rem; }
+    footer .legal-links { flex-direction: column; gap: 12px; }
+    footer .legal-link-row {
+      display: flex; justify-content: center; align-items: center;
+      flex-wrap: wrap; gap: 12px 22px; width: 100%;
+    }
+    footer .legal-link-row a {
+      display: inline-block; line-height: 1.4;
+      text-underline-offset: 3px; text-align: center;
+    }
+    @media (max-width: 600px) {
+      footer { padding: 24px 14px 18px; }
+      footer .legal-links { gap: 13px; padding-top: 14px; margin-bottom: 14px; }
+      footer .legal-link-row { gap: 13px 22px; }
+      footer .legal-link-row a { font-size: 0.82rem; }
+      footer > p:last-child { max-width: 320px; font-size: 0.78rem; }
+    }
 
     .whatsapp-float {
       position: fixed; bottom: 22px; right: 20px; z-index: 999;
@@ -662,19 +678,6 @@
 <!-- COLDMATRIX PREMIUM BYLINE BLOCK            -->
 <!-- ========================================== -->
 <style>
-  .cm-byline-wrapper { display: flex; align-items: center; gap: 14px; margin: 16px 0 24px 0; padding: 10px 14px; background: #11151C; border: 2px solid #D4AF37; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.4); font-family: 'Inter', sans-serif; }
-  .cm-byline-avatar { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #FFD700, #D4AF37); color: #0A0F14; display: flex; align-items: center; justify-content: center; font-weight: 900; font-family: 'Oswald', sans-serif; font-size: 1.2rem; flex-shrink: 0; border: 2px solid #FFF; }
-  .cm-byline-content { display: flex; flex-direction: column; gap: 3px; line-height: 1.4; }
-  .cm-byline-name { color: #FFD700; font-weight: 800; font-size: 0.9rem; text-decoration: none; transition: color 0.2s; }
-  .cm-byline-name:hover { color: #FFFFFF; text-decoration: underline; }
-  .cm-byline-role { color: #C8CDD4; font-size: 0.78rem; font-weight: 600; }
-  .cm-byline-date { color: #8B98A5; font-size: 0.72rem; font-weight: 500; margin-top: 2px; }
-  @media (max-width: 500px) {
-    .cm-byline-wrapper { padding: 12px 14px; gap: 10px; }
-    .cm-byline-avatar { width: 40px; height: 40px; font-size: 1rem; }
-    .cm-byline-name { font-size: 0.85rem; }
-    .cm-byline-role { font-size: 0.72rem; }
-  }
 /* ===== TYPOGRAPHY SCALE (SITE-WIDE) ===== */
 h1 { font-size: 2.4rem !important; font-weight: 800 !important; letter-spacing: -0.01em !important; line-height: 1.2 !important; }
 h2 { font-size: 1.6rem !important; font-weight: 700 !important; line-height: 1.3 !important; }
@@ -728,12 +731,12 @@ h3 { margin-bottom: 16px !important; }
 
       <h2>Building Dimensions</h2>
       <div class="grid3">
-        <div class="field"><label id="lblLen">Length (m)</label><input type="number" id="pLen" value="40" step="any"></div>
-        <div class="field"><label id="lblWid">Width / Span (m)</label><input type="number" id="pWid" value="20" step="any"></div>
-        <div class="field"><label id="lblHt">Eave Height (m)</label><input type="number" id="pHt" value="6" step="any"></div>
+        <div class="field"><label id="lblLen">Length (m)</label><input type="number" id="pLen" placeholder="e.g. 40" min="0.01" step="any"></div>
+        <div class="field"><label id="lblWid">Width / Span (m)</label><input type="number" id="pWid" placeholder="e.g. 20" min="0.01" step="any"></div>
+        <div class="field"><label id="lblHt">Eave Height (m)</label><input type="number" id="pHt" placeholder="e.g. 6" min="0.01" step="any"></div>
       </div>
       <div class="grid2">
-        <div class="field"><label id="lblBay">Bay Spacing (m)</label><input type="number" id="pBay" value="6" step="any"></div>
+        <div class="field"><label id="lblBay">Bay Spacing (m)</label><input type="number" id="pBay" placeholder="e.g. 6" min="0.01" step="any"></div>
         <div class="field">
           <label>Crane / Heavy Load?</label>
           <select id="pCrane">
@@ -1064,13 +1067,19 @@ h3 { margin-bottom: 16px !important; }
     </div>
 
     <div class="legal-links">
-      <a href="privacy-policy.html">Privacy Policy</a>
-    <a href="privacy-policy.html#ccpa">Do Not Sell My Info</a>
-    <a href="#" onclick="resetCookieConsent(); return false;">Cookie Settings</a>
-      <a href="terms-of-use.html">Terms of Use</a>
-      <a href="cookie-policy.html">Cookie Policy</a>
-      <a href="security.html">Security</a>
-    <a href="author.html">Author</a>
+      <div class="legal-link-row">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="privacy-policy.html#ccpa">Do Not Sell My Info</a>
+      </div>
+      <div class="legal-link-row">
+        <a href="#" onclick="resetCookieConsent(); return false;">Cookie Settings</a>
+        <a href="terms-of-use.html">Terms of Use</a>
+        <a href="cookie-policy.html">Cookie Policy</a>
+      </div>
+      <div class="legal-link-row">
+        <a href="security.html">Security</a>
+        <a href="author.html">Author</a>
+      </div>
     </div>
 
     <p style="color:#8B98A5; font-size:0.8rem;">Powered by <a href="index.html">ColdMatrix</a> — Free tools for everyone.</p>
@@ -1147,9 +1156,9 @@ h3 { margin-bottom: 16px !important; }
       const H = parseFloat(document.getElementById('pHt').value) || 0;
       const bay = parseFloat(document.getElementById('pBay').value) || 0;
       const unitLabel = lenUnit === 'meter' ? 'm' : 'ft';
-      document.getElementById('vLen').textContent = `Length: ${L} ${unitLabel}`;
-      document.getElementById('vHt').textContent = `Eave: ${H} ${unitLabel}`;
-      document.getElementById('vBay').textContent = `Bay spacing: ${bay} ${unitLabel}`;
+      document.getElementById('vLen').textContent = `Length: ${L || '—'} ${L ? unitLabel : ''}`;
+      document.getElementById('vHt').textContent = `Eave: ${H || '—'} ${H ? unitLabel : ''}`;
+      document.getElementById('vBay').textContent = `Bay spacing: ${bay || '—'} ${bay ? unitLabel : ''}`;
     }
 
     ['pLen','pWid','pHt','pBay'].forEach(id => {
@@ -1161,6 +1170,11 @@ h3 { margin-bottom: 16px !important; }
       let L = parseFloat(document.getElementById('pLen').value) || 0;
       let W = parseFloat(document.getElementById('pWid').value) || 0;
       let H = parseFloat(document.getElementById('pHt').value) || 0;
+      const baySpacing = parseFloat(document.getElementById('pBay').value) || 0;
+      if (![L, W, H, baySpacing].every(value => Number.isFinite(value) && value > 0)) {
+        alert('Please enter valid values greater than zero for Length, Width / Span, Eave Height, and Bay Spacing.');
+        return;
+      }
       const crane = parseInt(document.getElementById('pCrane').value);
       const wind = parseInt(document.getElementById('pWind')?.value || 0);
       const collateral = parseInt(document.getElementById('pCollateral')?.value || 0);
@@ -1230,11 +1244,11 @@ h3 { margin-bottom: 16px !important; }
 
     // ============ RESET ============
     window.resetPEBForm = function() {
-      if (!confirm('Reset all fields to defaults?')) return;
-      document.getElementById('pLen').value = 40;
-      document.getElementById('pWid').value = 20;
-      document.getElementById('pHt').value = 6;
-      document.getElementById('pBay').value = 6;
+      if (!confirm('Clear the building dimensions and reset the other options?')) return;
+      document.getElementById('pLen').value = '';
+      document.getElementById('pWid').value = '';
+      document.getElementById('pHt').value = '';
+      document.getElementById('pBay').value = '';
       document.getElementById('pCrane').value = '0';
       document.getElementById('pWind').value = '1';
       document.getElementById('pCollateral').value = '1';
@@ -1561,15 +1575,51 @@ if ('serviceWorker' in navigator) {
   }
   .edu-section h2, .edu-section h3, .edu-section p, .edu-section li, .coldmatrix-note, .local-bridge p { color: #0A0F14 !important; }
 
-  /* 3. Fix Sleek Install Button */
+  /* 3. Compact install bar — preserve the slim pill layout */
   .install-bar, #cmInstallBar {
-    width: 95% !important; max-width: 500px !important; margin: 20px auto !important;
-    padding: 12px 20px !important; border-radius: 50px !important; display: flex !important;
-    flex-direction: row !important; justify-content: center !important; align-items: center !important;
-    gap: 12px !important; box-sizing: border-box !important; height: auto !important;
+    width: fit-content !important;
+    max-width: calc(100% - 32px) !important;
+    margin: 16px auto !important;
+    padding: 8px 10px 8px 14px !important;
+    border-radius: 999px !important;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 10px !important;
+    box-sizing: border-box !important;
+    height: auto !important;
+    min-height: 0 !important;
+    white-space: nowrap !important;
+    font-size: 0.82rem !important;
+    line-height: 1.2 !important;
+    font-weight: 700 !important;
   }
-  .install-bar { font-size: 0.85rem !important; font-weight: 700 !important; }
-  .install-bar button, #cmInstallBar button { padding: 6px 16px !important; font-size: 0.8rem !important; border-radius: 6px !important; white-space: nowrap !important; width: auto !important; height: auto !important; min-height: 30px !important; }
+  .install-bar button, #cmInstallBar button {
+    flex: 0 0 auto !important;
+    padding: 7px 14px !important;
+    font-size: 0.78rem !important;
+    line-height: 1.1 !important;
+    border-radius: 999px !important;
+    white-space: nowrap !important;
+    width: auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+  }
+  @media (max-width: 420px) {
+    .install-bar, #cmInstallBar {
+      max-width: calc(100% - 24px) !important;
+      gap: 7px !important;
+      padding: 7px 8px 7px 11px !important;
+      font-size: 0.75rem !important;
+    }
+    .install-bar button, #cmInstallBar button {
+      padding: 7px 11px !important;
+      font-size: 0.74rem !important;
+    }
+  }
 </style>
 
 <div id="cookie-notice">
