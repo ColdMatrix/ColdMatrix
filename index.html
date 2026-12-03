@@ -9,8 +9,8 @@
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0A2342">
   <link rel="manifest" href="manifest.json?v=1">
-  <title>ColdMatrix Tools | Engineering &amp; Business Calculators</title>
-  <meta name="description" content="Free engineering and business calculators for PEB steel, cold storage, sandwich panels, concrete, solar systems and construction cost estimates.">
+  <title>ColdMatrix Tools — Prefabricated Engineering Calculators: PEB Steel, Cold Storage, Sandwich Panels | ColdMatrix</title>
+  <meta name="description" content="Professional engineering calculators for PEB steel structures, cold storage cooling load, sandwich panels, CFT concrete estimation, electrical solar system design, and construction cost planning.">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1111,6 +1111,23 @@ html body .category-grid .cat-card:hover .cat-arrow {
       inset 1px 0 0 rgba(125, 84, 154, 0.12),
       inset -1px 0 0 rgba(125, 84, 154, 0.12),
       inset 0 -1px 0 rgba(38, 13, 54, 0.40) !important;
+  }
+</style>
+
+
+<style id="cm-desktop-render-optimization">
+  /*
+    Desktop-only rendering optimization:
+    These two elements already have fully opaque gradient backgrounds,
+    so backdrop-filter does not contribute a visible glass effect here.
+    Keep all mobile styling and all other glass surfaces unchanged.
+  */
+  @media (min-width: 901px) {
+    html body .hero-text-box,
+    html body #cookie-notice.cm-cookie-notice {
+      -webkit-backdrop-filter: none !important;
+      backdrop-filter: none !important;
+    }
   }
 </style>
 
