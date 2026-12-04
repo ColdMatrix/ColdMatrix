@@ -21,8 +21,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="index, follow">
   <meta name="color-scheme" content="light">
-  <title>Cooling Requirement Calculator | BTU, TR &amp; kW</title>
-  <meta name="description" content="Estimate cooling capacity for cold rooms, freezers and storage spaces in BTU/hr, TR or kW using this online refrigeration calculator.">
+  <title>Cooling Requirement Calculator – BTU, TR &amp; kW for Cold Rooms | ColdMatrix</title>
+  <meta name="description" content="Calculate cooling load in BTU/hr, TR, and kW for cold rooms, freezers, and storage spaces. Professional refrigeration capacity estimator for engineers and contractors.">
   <meta name="keywords" content="cooling load calculator, refrigeration capacity, BTU TR kW, cold room cooling, heat load calculation, freezer sizing">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ColdMatrix Tools">
@@ -202,12 +202,12 @@
     .danger-box { background: #FFE8E8; border: 2px solid var(--gold); border-left: 5px solid #EF4444; color: #7F1D1D; border-radius: 10px; padding: 12px 16px; margin-top: 10px; font-size: 0.88rem; font-weight: 700; line-height: 1.6; }
     .success-box { background: #E8F7EE; border: 2px solid var(--gold); border-left: 5px solid #10B981; color: #064E3B; border-radius: 10px; padding: 12px 16px; margin-top: 10px; font-size: 0.88rem; font-weight: 700; line-height: 1.6; }
   
-  ..btn-primary { width: 100%; background: var(--gold-gradient); color: #0A0F14; border: 2px solid var(--gold-bright); padding: 18px 16px; border-radius: 12px; font-family: 'Oswald', sans-serif; font-weight: 900; font-size: 1.15rem; text-transform: uppercase; cursor: pointer; box-shadow: 0 4px 15px rgba(212,175,55,0.4), inset 0 2px 0 rgba(255,255,255,0.4); transition: all 0.3s ease; letter-spacing: 1px; text-shadow: 0 1px 1px rgba(255,255,255,0.3); }
+  .btn-primary { width: 100%; background: var(--gold-gradient); color: #0A0F14; border: 2px solid var(--gold-bright); padding: 18px 16px; border-radius: 12px; font-family: 'Oswald', sans-serif; font-weight: 900; font-size: 1.15rem; text-transform: uppercase; cursor: pointer; box-shadow: 0 4px 15px rgba(212,175,55,0.4), inset 0 2px 0 rgba(255,255,255,0.4); transition: all 0.3s ease; letter-spacing: 1px; text-shadow: 0 1px 1px rgba(255,255,255,0.3); }
 .btn-primary:hover { background: linear-gradient(135deg, #FFD700 0%, #E8C96A 50%, #D4AF37 100%); border-color: #FFFFFF; box-shadow: 0 8px 25px rgba(255, 215, 0, 0.6), inset 0 2px 0 rgba(255,255,255,0.6); transform: translateY(-2px); }
 .btn-primary:active { transform: translateY(1px); box-shadow: 0 2px 10px rgba(212,175,55,0.4); }
 .btn-primary:disabled { opacity:0.45; cursor:not-allowed; transform:none; }
     
-    ..btn-reset { background: #1A222C; color: var(--gold-bright); border: 2px solid var(--gold); padding: 14px 18px; border-radius: 12px; font-family: 'Oswald', sans-serif; font-weight: 900; font-size: 0.95rem; text-transform: uppercase; cursor: pointer; transition: all 0.3s ease; letter-spacing: 1px; white-space: nowrap; box-shadow: inset 0 2px 5px rgba(0,0,0,0.5); }
+    .btn-reset { background: #1A222C; color: var(--gold-bright); border: 2px solid var(--gold); padding: 14px 18px; border-radius: 12px; font-family: 'Oswald', sans-serif; font-weight: 900; font-size: 0.95rem; text-transform: uppercase; cursor: pointer; transition: all 0.3s ease; letter-spacing: 1px; white-space: nowrap; box-shadow: inset 0 2px 5px rgba(0,0,0,0.5); }
 .btn-reset:hover { background: #222C3A; border-color: var(--gold-bright); color: #FFFFFF; transform: translateY(-2px); box-shadow: 0 0 18px var(--gold-glow), inset 0 2px 5px rgba(0,0,0,0.5); }
 .btn-reset:active { transform: translateY(1px); box-shadow: inset 0 2px 8px rgba(0,0,0,0.8); }
     
@@ -215,15 +215,15 @@
     .btn-row-fixed { display: flex; gap: 12px; margin-top: 20px; align-items: stretch; }
     .btn-row-fixed .btn-primary { flex: 3; min-height: 70px; }
     .btn-row-fixed .btn-reset { flex: 1; min-height: 70px; font-size: 1rem; }
-    .results-container { background: var(--card-bg); border: 2px solid var(--gold); border-radius: 16px; padding: 28px; margin-top: 28px; display: none; backdrop-filter: blur(8px); color: #FFFFFF; min-height: 400px; box-shadow: 0 12px 40px rgba(0,0,0,0.6); }
+    .results-container { background: linear-gradient(145deg,#F7F8FA 0%,#E6EAF0 52%,#F4F6F8 100%); border: 2px solid var(--gold); border-radius: 16px; padding: 26px; margin: 28px auto 0; display: none; color: #172235; width: 100%; max-width: 100%; box-sizing: border-box; min-height: 400px; box-shadow: 0 12px 34px rgba(0,0,0,0.34), inset 0 1px 0 #FFFFFF; }
     .result-section-title { font-family: 'Oswald', sans-serif; color: var(--gold-bright); font-size: 1.05rem; margin: 22px 0 12px 0; padding-bottom: 8px; border-bottom: 2px solid var(--gold); text-transform: uppercase; font-weight: 700; letter-spacing: 0.5px; }
-    .result-row { display: flex; justify-content: space-between; align-items: center; padding: 11px 6px; border-bottom: 1px solid rgba(212,175,55,0.2); font-size: 0.94rem; font-weight: 500; gap: 12px; flex-wrap: wrap; }
-    .result-row span:first-child { color: #C7D6E0; flex: 1; min-width: 150px; }
-    .result-row span:last-child { color: #FFFFFF; font-weight: 700; text-align: right; }
-    .highlight-row { background: linear-gradient(135deg, rgba(212,175,55,0.2), rgba(79,195,247,0.08)); padding: 16px; border-radius: 12px; margin: 14px 0; border: 1px solid var(--gold); display: flex; justify-content: space-between; align-items: center; box-shadow: 0 0 12px rgba(212,175,55,0.2); gap: 12px; flex-wrap: wrap; }
-    .highlight-row .label { color: var(--gold-bright); font-weight: 800; font-size: 1rem; }
-    .highlight-row .value { color: var(--gold-bright); font-size: 1.15rem; font-weight: 800; text-align: right; }
-    .report-label { font-weight: 700; margin-top: 22px; color: #FFFFFF; font-size: 0.98rem; font-family: 'Oswald', sans-serif; letter-spacing: 0.5px; text-transform: uppercase; }
+    .result-row { display: flex; justify-content: space-between; align-items: center; padding: 11px 6px; border-bottom: 1px solid rgba(34,52,76,0.14); font-size: 0.94rem; font-weight: 500; gap: 12px; flex-wrap: wrap; }
+    .result-row span:first-child { color: #465568; flex: 1; min-width: 150px; }
+    .result-row span:last-child { color: #14243A; font-weight: 800; text-align: right; }
+    .highlight-row { background: linear-gradient(135deg,#FFF7D8,#E7EDF5); padding: 16px; border-radius: 12px; margin: 14px 0; border: 1px solid var(--gold); display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 14px rgba(30,45,65,0.12); gap: 12px; flex-wrap: wrap; }
+    .highlight-row .label { color: #7B5B08; font-weight: 900; font-size: 1rem; }
+    .highlight-row .value { color: #725000; font-size: 1.15rem; font-weight: 900; text-align: right; }
+    .report-label { font-weight: 800; margin-top: 22px; color: #26384E; font-size: 0.98rem; font-family: 'Oswald', sans-serif; letter-spacing: 0.5px; text-transform: uppercase; }
     .action-buttons { margin-top: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .action-btn { width: 100%; padding: 12px; border-radius: 10px; cursor: pointer; font-weight: 800; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; gap: 8px; text-transform: uppercase; font-family: 'Oswald', sans-serif; background: #C8CDD4; color: #0A0F14; border: 2px solid var(--gold); transition: all 0.2s; letter-spacing: 0.5px; }
     .action-btn:hover { background: #D5D9DE; border-color: var(--gold-bright); transform: translateY(-2px); box-shadow: 0 0 18px var(--gold-glow); }
@@ -350,6 +350,21 @@
   box-shadow: inset 0 2px 10px rgba(0,0,0,0.8), 0 6px 20px rgba(212,175,55,0.3) !important;
 }
 /* ========================================= */
+
+    /* Compact ColdMatrix consultation CTA: CSS and inline SVG only. */
+    .cm-project-cta { max-width:760px; margin:22px auto 26px; padding:18px 22px 20px; border:1px solid rgba(212,175,55,.72); border-radius:15px; background:linear-gradient(145deg,#101923 0%,#172333 100%); color:#E9EEF5; text-align:center; box-sizing:border-box; box-shadow:0 7px 20px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.05); }
+    .cm-project-cta h2 { margin:0 0 7px; color:#F2CB55; font-family:'Oswald',sans-serif; font-size:clamp(1.15rem,2vw,1.4rem); letter-spacing:.035em; line-height:1.25; }
+    .cm-project-cta p { margin:0 auto 14px; color:#DCE4ED; font-size:clamp(.94rem,1.35vw,1.02rem); line-height:1.45; }
+    .cm-project-cta .cm-wa-link { display:inline-flex; align-items:center; justify-content:center; gap:10px; width:min(100%,420px); min-height:50px; box-sizing:border-box; padding:11px 20px; border:1px solid #FFE27A; border-radius:10px; background:linear-gradient(135deg,#F5D66F 0%,#D4AF37 55%,#B8860B 100%); color:#101820; font-weight:800; font-size:1rem; line-height:1.2; text-decoration:none; text-align:center; box-shadow:0 4px 13px rgba(212,175,55,.20),inset 0 1px 0 rgba(255,255,255,.48); transition:filter .18s ease,box-shadow .18s ease; }
+    .cm-project-cta .cm-wa-link:hover { filter:brightness(1.06); box-shadow:0 5px 16px rgba(212,175,55,.28),inset 0 1px 0 rgba(255,255,255,.55); }
+    .cm-project-cta .cm-wa-link:focus-visible { outline:3px solid #FFFFFF; outline-offset:4px; }
+    .cm-project-cta .cm-wa-icon { display:inline-flex; align-items:center; justify-content:center; flex:0 0 29px; width:29px; height:29px; }
+    .cm-project-cta .cm-wa-icon svg { display:block; width:27px; height:27px; }
+    @media (prefers-reduced-motion:reduce) { .cm-project-cta .cm-wa-link { transition:none; } }
+    @media (max-width:600px) { .cm-project-cta { margin:17px 12px 22px; padding:16px 14px 17px; border-radius:13px; } .cm-project-cta p { margin-bottom:12px; } .cm-project-cta .cm-wa-link { width:100%; padding:10px 13px; font-size:.96rem; } }
+    /* Keep report contact details readable on the light report/export surface. */
+    .contact-note { color: #17212B !important; }
+    .contact-note strong { color: #765600 !important; }
   </style>
   <script type="application/ld+json">
   {
@@ -535,20 +550,21 @@ h3 { margin-bottom: 16px !important; }
       <!-- CLIMATE PRESET -->
       <div class="result-section-title">🌍 Ambient Temperature</div>
       <div class="field">
-        <label>City / Climate Preset</label>
+        <label>Quick Climate Preset (illustrative only)</label>
         <select id="climatePreset" onchange="applyClimatePreset()">
-          <option value="45" selected>Lahore / Multan (Extreme Summer 45°C)</option>
-          <option value="42">Karachi (Hot &amp; Humid 42°C)</option>
-          <option value="40">Islamabad / Delhi (Moderate 40°C)</option>
-          <option value="35">Quetta / London (Cooler 35°C)</option>
-          <option value="32">New York / Paris (Mild 32°C)</option>
-          <option value="30">Toronto / Moscow (Cool 30°C)</option>
+          <option value="45" selected>Very hot design example — 45°C</option>
+          <option value="42">Hot-humid design example — 42°C</option>
+          <option value="40">Hot design example — 40°C</option>
+          <option value="35">Warm design example — 35°C</option>
+          <option value="32">Mild design example — 32°C</option>
+          <option value="30">Cool design example — 30°C</option>
           <option value="custom">Custom Ambient Temperature</option>
         </select>
       </div>
       <div class="field">
-        <label>Ambient (Outside) Temp (°C)</label>
+        <label>Design Ambient (Outside Air) Temperature (°C)</label>
         <input type="text" inputmode="decimal" id="ambientTemp" value="45">
+        <small style="color:#AAB4C0;">Use the local summer design dry-bulb condition for the project, not an annual average. The presets are illustrative starting points; account for solar exposure where relevant.</small>
       </div>
 
       <!-- FIRE SAFETY REGIONAL LOGIC — EXPANDED COUNTRIES -->
@@ -653,7 +669,7 @@ h3 { margin-bottom: 16px !important; }
           </select>
         </div>
         <div class="field">
-          <label>Recommended Panel Core (Auto)</label>
+          <label>Indicative Panel Core (Auto)</label>
           <input type="text" id="firePanelCore" readonly style="background:#FFFFFF; font-weight:800; color:#A07828;">
         </div>
       </div>
@@ -662,11 +678,11 @@ h3 { margin-bottom: 16px !important; }
       <!-- AIR CHANGES -->
       <div class="result-section-title">🚪 Door Usage / Air Changes</div>
       <div class="field">
-        <label>Air Changes per Hour (ACH)</label>
+        <label>Equivalent Air Changes per Hour (ACH) — estimate</label>
         <select id="airChanges" onchange="updateSuggestion()">
-          <option value="0.5">Low (0.5) – rare access / small door</option>
-          <option value="1.0" selected>Medium (1.0) – standard commercial usage</option>
-          <option value="1.8">Heavy (1.8) – frequent forklift / large door</option>
+          <option value="0.5">Low (0.5) – limited door use (indicative)</option>
+          <option value="1.0" selected>Medium (1.0) – moderate access (indicative)</option>
+          <option value="1.8">Heavy (1.8) – frequent access (indicative)</option>
         </select>
       </div>
 
@@ -679,7 +695,7 @@ h3 { margin-bottom: 16px !important; }
           <input type="text" inputmode="decimal" id="roomTemp" value="-20" style="flex:1;">
         </div>
         <div style="font-size:0.75rem; color:#8B98A5; margin-top:6px;">💡 Tip: Type minus ( - ) for freezer temperatures, or tap the ± button to toggle sign.</div>
-        <div id="floorAdvisory" class="success-box" style="display:none;">❄️ Floor must be insulated (preferably 100 mm insulation sheets).</div>
+        <div id="floorAdvisory" class="success-box" style="display:none;">❄️ Low-temperature floors need a project-specific insulation, vapour-control and (where required) subfloor frost-protection design.</div>
       </div>
       <div class="grid-2">
         <div class="field">
@@ -702,8 +718,8 @@ h3 { margin-bottom: 16px !important; }
       </div>
       <div class="grid-2">
         <div class="field">
-          <label>Daily Product Load (kg/day) – optional</label>
-          <input type="number" id="dailyProductKg" placeholder="For accurate estimate enter daily product mass">
+          <label>Daily Product Throughput (kg/day) — optional</label>
+          <input type="number" id="dailyProductKg" placeholder="Enter daily mass to estimate sensible and latent product pull-down; otherwise an indicative floor-area allowance is used">
         </div>
         <div class="field">
           <label>Product Entry Temp (°C)</label>
@@ -713,22 +729,43 @@ h3 { margin-bottom: 16px !important; }
           </div>
         </div>
       </div>
+      <div class="result-section-title">🧪 Advanced Engineering Inputs</div>
+      <div class="grid-2">
+        <div class="field"><label>Insulation Core Type (reference preset)</label><select id="insulationPreset"><option value="puf" selected>PUF / PUR board — λ 0.024 W/m·K</option><option value="pir">PIR cellular — λ 0.027 W/m·K</option><option value="xps">XPS — λ 0.035 W/m·K</option><option value="eps">EPS — λ 0.037 W/m·K</option><option value="custom">Custom / manufacturer declared</option></select><small style="color:#AAB4C0;">Reference values are indicative aged-board data. Use the declared value from the actual product datasheet.</small></div>
+        <div class="field"><label>Core Thermal Conductivity λ (W/m·K)</label><input type="number" id="panelLambda" value="0.024" min="0.01" max="0.1" step="0.001"><small style="color:#AAB4C0;">Core conductivity only; joints, fixings and thermal bridges are not included.</small></div>
+        <div class="field"><label>Product Pull-Down Time (hours/day)</label><input type="number" id="productPullDownHours" value="18" min="1" max="24" step="0.5"></div>
+        <div class="field"><label>Product Specific Heat Above Freezing (kJ/kg·K)</label><input type="number" id="productCpAbove" value="3.7" min="0.1" max="10" step="0.1"></div>
+        <div class="field"><label>Product Freezing Point (°C)</label><input type="number" id="productFreezePoint" value="-1.5" min="-30" max="10" step="0.1"></div>
+        <div class="field"><label>Product Latent Heat of Freezing (kJ/kg)</label><input type="number" id="productLatentHeat" value="250" min="0" max="400" step="1"></div>
+        <div class="field"><label>Product Specific Heat Below Freezing (kJ/kg·K)</label><input type="number" id="productCpBelow" value="1.9" min="0.1" max="10" step="0.1"></div>
+        <div class="field"><label>Internal Heat Gain — lights, fans, people (W)</label><input type="number" id="internalLoadW" value="0" min="0" step="10"></div>
+        <div class="field"><label>Humidity Ratio Difference (g/kg dry air)</label><input type="number" id="humidityDelta" value="5" min="0" max="30" step="0.5"></div>
+        <div class="field"><label>Floor / Ground Temperature (°C)</label><input type="number" id="floorTemp" value="25" step="0.5"></div>
+        <div class="field"><label>Floor U-Value (W/m²·K)</label><input type="number" id="floorUValue" value="0.35" min="0.05" max="5" step="0.01"><small style="color:#AAB4C0;">Preliminary UA assumption only; ground-coupled slab design needs soil and slab inputs.</small></div>
+        <div class="field"><label>Other Gains — solar, thermal bridges, pipework (W)</label><input type="number" id="otherLoadW" value="0" min="0" step="10"></div>
+        <div class="field"><label>Equipment-Related Allowance (%)</label><input type="number" id="equipmentFraction" value="8" min="0" max="50" step="1"></div>
+        <div class="field"><label>Assumed System COP (cooling / electrical input)</label><input type="number" id="designCOP" value="1.8" min="0.5" max="6" step="0.1"><small style="color:#AAB4C0;">Replace with manufacturer performance at design evaporating / condensing conditions.</small></div>
+        <div class="field"><label>Motor Efficiency (fraction)</label><input type="number" id="motorEfficiency" value="0.90" min="0.5" max="1" step="0.01"></div>
+      </div>
+      <div class="coldmatrix-note">These are editable engineering assumptions. Use actual panel test data, product thermophysical properties, measured psychrometric conditions and manufacturer equipment selection data for final design. Equivalent ACH is a simplified infiltration estimate.</div>
 
       <!-- SUGGESTION BOX -->
       <div class="suggestion-box" id="suggestionBox">
         <span class="title">❄️ ColdMatrix Suggests:</span>
         <span id="suggestedThickness">125mm Panels</span>
         <span style="color:#0A0F14;">|</span>
-        <span id="suggestedUnit">— HP / — TR</span>
-        <button class="btn-small" onclick="applySuggestion()">Apply</button>
+        <span id="suggestedUnit">— HP equivalent / — TR</span>
+        <button class="btn-small" onclick="applySuggestion()">Apply Estimate</button>
       </div>
+      <div class="coldmatrix-note">The suggested panel thickness is a temperature-based starting guide, not a global code minimum. The HP figure is an indicative shaft-power equivalent from the entered COP and motor efficiency—not a compressor model selection. Confirm actual equipment capacity from manufacturer data.</div>
 
       <!-- MANUAL OVERRIDE -->
       <div class="result-section-title">⚙️ Refrigeration Unit (Manual Override)</div>
       <div class="grid-2">
-        <div class="field"><label>Unit HP (e.g. 6)</label><input type="number" id="manualHP" placeholder="Auto calculated"></div>
-        <div class="field"><label>Unit TR (e.g. 5.2)</label><input type="number" id="manualTR" placeholder="Auto calculated"></div>
+        <div class="field"><label>Selected Compressor Motor HP (manual)</label><input type="number" id="manualHP" placeholder="Use indicative estimate if blank"></div>
+        <div class="field"><label>Selected Refrigeration Capacity (TR, manual)</label><input type="number" id="manualTR" placeholder="Use calculated load if blank"></div>
       </div>
+      <div class="coldmatrix-note">Manual HP and TR are independent manufacturer selections. The calculator does not convert one into the other using a fixed ratio. A 50/50 two-compressor split is not N+1 standby redundancy.</div>
       <div class="field">
         <label style="display:flex; align-items:center; gap:8px;">
           <input type="checkbox" id="dualCompressor" style="width:auto;"> Redundant Dual Compressor Setup
@@ -770,7 +807,7 @@ h3 { margin-bottom: 16px !important; }
         <strong>❄️ Condensing Unit:</strong> Must be installed in a well-ventilated area with minimum clearance as per manufacturer guidelines.
       </div>
       <div class="coldmatrix-note" id="evapAdvice" style="display:none;">
-        <strong>❄️ Evaporator:</strong> Choose correct fin spacing for the room temperature. Electric defrost required for freezer applications.
+        <strong>❄️ Evaporator:</strong> Choose correct fin spacing for the room temperature. Select defrost method to suit coil temperature, moisture load, operating schedule and manufacturer design.
       </div>
 
       <div class="btn-row-fixed">
@@ -787,14 +824,18 @@ h3 { margin-bottom: 16px !important; }
       <div class="result-row"><span>🧱 Suggested Panel Thickness</span><span id="sThickness">—</span></div>
 
       <div class="result-section-title">🌡️ Cooling Load Breakdown</div>
-      <div class="result-row"><span>Transmission Load</span><span id="sTransLoad">—</span></div>
-      <div class="result-row"><span>Product Load</span><span id="sProdLoad">—</span></div>
-      <div class="result-row"><span>Infiltration Load</span><span id="sInfLoad">—</span></div>
-      <div class="result-row"><span>Equipment Load (15%)</span><span id="sEquipLoad">—</span></div>
+      <div class="result-row"><span>Wall / Roof Transmission</span><span id="sTransLoad">—</span></div>
+      <div class="result-row"><span>Floor Transmission</span><span id="sFloorLoad">—</span></div>
+      <div class="result-row"><span>Product Cooling / Freezing</span><span id="sProdLoad">—</span></div>
+      <div class="result-row"><span>Infiltration — sensible + latent estimate</span><span id="sInfLoad">—</span></div>
+      <div class="result-row"><span>Internal Heat Gains</span><span id="sInternalLoad">—</span></div>
+      <div class="result-row"><span>Other Heat Gains</span><span id="sOtherLoad">—</span></div>
+      <div class="result-row"><span>Equipment-Related Allowance</span><span id="sEquipLoad">—</span></div>
       <div class="result-row"><span>Safety Factor Applied</span><span id="sSafetyLoad">—</span></div>
       <div class="highlight-row">
         <span class="label">⚙️ Total Cooling Load</span>
         <span class="value" id="sRefLoad">—</span>
+        <div class="result-row"><span>Equivalent Capacity</span><span id="sCapacityUnits">—</span></div>
       </div>
       <div class="highlight-row">
         <span class="label">⚙️ Recommended Refrigeration Unit</span>
@@ -813,7 +854,7 @@ h3 { margin-bottom: 16px !important; }
 
       <div style="margin-top: 20px; text-align: center;">
         <button class="btn-primary" style="width:100%; padding:14px; font-size:1rem;" onclick="openLeadModal()">
-          📥 Download Certified Technical Estimate &amp; Material Specification PDF
+          📥 Download Preliminary Cooling Load &amp; Equipment Estimate PDF
         </button>
       </div>
 
@@ -824,6 +865,16 @@ h3 { margin-bottom: 16px !important; }
       </div>
     </div>
 
+    <!-- COLDMATRIX PROJECT CONSULTATION CTA -->
+    <section class="cm-project-cta" aria-labelledby="cm-project-cta-title">
+      <h2 id="cm-project-cta-title">NEED PROJECT ADVICE?</h2>
+      <p>Our team is here to help. Let's discuss your project.</p>
+      <a class="cm-wa-link" href="https://wa.me/923333228470?text=Hello%20ColdMatrix%2C%20I%20would%20like%20to%20discuss%20my%20project." target="_blank" rel="noopener noreferrer" aria-label="Contact ColdMatrix on WhatsApp about your project">
+        <span class="cm-wa-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M16 3.5a12 12 0 0 0-10.3 18.2L4.5 28l6.5-1.7A12 12 0 1 0 16 3.5Z"/><path d="M11.2 9.7c-.5 0-.9.2-1.2.6-.5.6-1.2 1.5-1.2 3 0 1.7 1.2 3.4 1.4 3.7.2.3 2.4 3.8 6 5.2 2.9 1.1 3.5.9 4.1.8.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.7-.1-.2-.4-.3-.8-.5l-2.5-1.2c-.3-.1-.6-.2-.8.2l-1.1 1.3c-.2.3-.4.3-.8.1-.4-.2-1.7-.6-3.2-1.9-1.2-1.1-2-2.4-2.2-2.8-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.2 0-.5 0-.7l-1.1-2.6c-.3-.7-.6-.7-.9-.7Z"/></svg></span>
+        <span>CONTACT US ON WHATSAPP</span>
+      </a>
+    </section>
+
     <!-- FOURIER'S LAW — SILVER -->
     <div class="edu-section">
       <h2>📘 Understanding Fourier's Heat Conduction Law in Cold Room Design</h2>
@@ -832,17 +883,17 @@ h3 { margin-bottom: 16px !important; }
 
       <p>The transmission load — typically 60–70% of the total cooling requirement — is calculated using this formula: <strong>Q = U × A × ΔT</strong>, where Q is the heat transfer rate (Watts), U is the overall heat transfer coefficient (W/m²K), A is the surface area (m²), and ΔT is the temperature difference between outside and inside.</p>
 
-      <p><strong>How sandwich panels minimize transmission load:</strong> Insulated sandwich panels use a rigid foam core (PUF or PIR) with very low thermal conductivity — around 0.022 W/mK for PUF. A 150mm PIR panel, for example, achieves a U-value of approximately 0.15 W/m²K. This means for every square meter of wall area and every degree of temperature difference, only 0.15 Watts of heat enters the room. Compare this to an uninsulated brick wall with a U-value of 1.5–2.0 W/m²K — that's 10× more heat gain, requiring a 10× larger refrigeration system.</p>
+      <p><strong>How sandwich panels minimize transmission load:</strong> Insulated sandwich panels use a low-conductivity core. The ASHRAE Handbook reference table lists aged-board values of approximately 0.023–0.026 W/m·K for polyurethane board, 0.027 W/m·K for the listed cellular PIR, 0.035 W/m·K for XPS and 0.037 W/m·K for EPS. These are reference values, not guaranteed properties for every commercial panel. Actual panel U-value depends on the declared core conductivity, thickness, facings, joints, fixings, ageing and thermal bridges. A wall U-value comparison alone does not determine the size of the whole refrigeration plant.</p>
 
       <p>For cold storage projects in hot climates like Pakistan, where ambient temperatures reach 45–50°C, selecting the correct panel thickness and core material is not just about energy efficiency — it directly determines whether your refrigeration system can maintain temperature at all. Our calculator uses these exact engineering formulas, combined with real-world safety factors, to estimate your cooling load and recommend the right panel thickness and refrigeration capacity.</p>
 
-      <div class="gold-line">✅ This calculator applies Fourier's Law with industry-standard U-values for PUF, PIR, and EPS panels — giving you a reliable preliminary estimate for budgeting and planning.</div>
+      <div class="gold-line">✅ This calculator applies the U × A × ΔT method using your entered core conductivity and nominal surface resistances; it does not contain certified manufacturer-specific panel U-values.</div>
     </div>
 
     <!-- PAKISTANI BLOCK — SILVER -->
     <div class="edu-section">
-      <h2>🏭 Factory-Direct PU/PIR Sandwich Panels &amp; Cold Room Construction in Pakistan</h2>
-      <p>While our digital engineering suite supports global standards, <strong>ColdMatrix Advanced Solutions</strong> operates a state-of-the-art manufacturing infrastructure supplying <strong>PU/PIR Sandwich Panels</strong> across Karachi, Lahore, Islamabad, and Balochistan. Whether you are planning a +4°C commercial pharmaceutical cold store or a -25°C deep-freeze industrial warehouse, our panels strictly comply with structural thermal demands.</p>
+      <h2>🏭 PU/PIR Sandwich Panels &amp; Cold Room Construction Solutions in Pakistan</h2>
+      <p>While our digital engineering suite supports global standards, <strong>ColdMatrix Advanced Solutions</strong> supports the sourcing and supply of <strong>PU/PIR Sandwich Panels</strong> across Karachi, Lahore, Islamabad, and Balochistan. Whether you are planning a +4°C commercial pharmaceutical cold store or a -25°C deep-freeze industrial warehouse, panel suitability must be verified against declared product data, tested assemblies and project-specific structural and thermal requirements.</p>
       <ul>
         <li><strong>Local Optimization:</strong> Designed to withstand extreme ambient temperatures up to 50°C in industrial hubs like Landhi, Korangi, and Port Qasim.</li>
         <li><strong>Cost Advantage:</strong> Save on international freight and import duties by sourcing premium, international-grade panels engineered right here in Karachi.</li>
@@ -890,7 +941,7 @@ h3 { margin-bottom: 16px !important; }
       <div class="contact-row">
         <span>📞 Office Phone: <a href="tel:+923333228470">+92 333 3228470</a></span>
         <span>💬 WhatsApp: <a href="https://wa.me/923333228470" target="_blank">+92 333 3228470</a></span>
-        <span>📍 Factory/H.Q: Karachi, Pakistan</span>
+        <span>📍 Office: Karachi, Pakistan</span>
       </div>
     </div>
 
@@ -901,113 +952,165 @@ h3 { margin-bottom: 16px !important; }
       <p>Cooling load calculation is the foundation of any successful refrigeration project. It determines the size of the compressor, evaporator, and condenser required to maintain a stable temperature inside a cold room or freezer. An undersized system will fail to reach the set point, while an oversized system will cycle too frequently, wasting energy and shortening equipment life. This guide explains the key concepts behind our cooling requirement calculator.</p>
 
       <h3>What Is Cooling Load?</h3>
-      <p>Cooling load is the total amount of heat energy that must be removed from a space per unit time, measured in BTU/hr, kW, or tons of refrigeration (TR). It is the sum of several heat sources:</p>
+      <p>Cooling load is the rate at which heat must be removed to hold a specified room condition over the design operating period. It is a rate of heat transfer—not the room's stored energy and not the electrical power consumed by the plant. The refrigeration system must be selected for the peak credible operating duty, the required product pull-down schedule and the chosen operating hours. A room's average daily load can conceal short periods of much higher demand.</p>
+      <p>ASHRAE groups refrigerated-facility load into five main categories: transmission through the envelope; product cooling, freezing and respiration; internal gains; infiltration of outside air; and heat generated by refrigeration equipment located in or serving the space. The first four create the net room load; equipment-related heat is then accounted for to establish the total duty at the relevant system boundary. <a href="https://handbook.ashrae.org/Handbooks/R26/SI/R26_Ch24/R26_ch24_si.aspx" target="_blank" rel="noopener">ASHRAE Handbook — Refrigerated-Facility Loads</a>.</p>
       <ul>
-        <li><strong>Transmission Load:</strong> Heat flowing through walls, roof, and floor due to temperature difference between inside and outside. Typically 60–70% of the total.</li>
-        <li><strong>Product Load:</strong> Heat released by products as they cool from entry temperature to storage temperature. For freezers, this includes the latent heat of freezing.</li>
-        <li><strong>Infiltration Load:</strong> Warm air entering through door openings and gaps. A major factor in high-traffic cold rooms.</li>
-        <li><strong>Equipment Load:</strong> Heat from electric motors, lights, fans, and people working inside. Typically 10–15% of total load.</li>
+        <li><strong>Transmission:</strong> Heat conducted through walls, roof, floor, doors and other envelope components.</li>
+        <li><strong>Product:</strong> Heat removed from incoming goods, including sensible cooling, latent heat of freezing where applicable, below-freezing cooling and product respiration.</li>
+        <li><strong>Internal:</strong> Heat from people, lights, motors, fans, forklifts, pumps and other equipment operating inside the refrigerated space.</li>
+        <li><strong>Infiltration:</strong> Sensible and moisture-related heat entering with outside air through doors, openings and leakage paths.</li>
+        <li><strong>Equipment-related:</strong> Heat released by evaporator fans, defrost systems, motors and other components, depending on their location and operating cycle.</li>
       </ul>
+      <p><strong>Important:</strong> No load category has a universal percentage of the total. In a quiet, well-insulated freezer, transmission may be important; in a busy loading dock or high-throughput room, product and infiltration loads may dominate. The operating profile determines the proportions.</p>
 
       <h3>Understanding the Units: BTU/hr, kW, and TR</h3>
       <ul>
-        <li><strong>BTU/hr:</strong> Common in North America. 1 TR = 12,000 BTU/hr.</li>
-        <li><strong>kW:</strong> Used internationally. 1 TR = 3.517 kW.</li>
-        <li><strong>TR (Ton of Refrigeration):</strong> The cooling required to freeze 1 ton of water into ice in 24 hours. Standard unit for commercial refrigeration.</li>
+        <li><strong>BTU/hr:</strong> A heat-transfer rate commonly used in North American equipment literature.</li>
+        <li><strong>kW of cooling:</strong> SI unit for the rate of heat removal. Do not confuse cooling kW with electrical input kW.</li>
+        <li><strong>TR (ton of refrigeration):</strong> A historical refrigeration-capacity unit. 1 TR = 12,000 BTU/h = approximately 3.5169 kW of cooling.</li>
       </ul>
-      <p>Our calculator automatically converts between these units so you always see a clear picture.</p>
+      <p>For example, a 10 TR refrigeration duty is approximately 35.17 kW of cooling. It does not mean the compressor draws 35.17 kW of electricity. Electrical input depends on system COP, operating temperatures, compressor efficiency, fans, pumps, defrost and controls.</p>
 
-      <h3>Product Entry Temperature – The Hidden Load</h3>
-      <p>One of the most overlooked factors in cold storage design is the temperature of the product when it enters the room. If frozen products such as meat, fish, or ice cream are shifted from a blast freezer at -42°C to -10°C, the cold room can maintain the required temperature easily because the product is already frozen. But if the same product arrives from outside at 35°C to 40°C, the cooling system must work much harder to bring it down to the required storage temperature.</p>
-      <p><strong>Practical Rule:</strong> Always consider the entry temperature of the product when sizing the refrigeration unit.</p>
+      <h3>Product Cooling: Sensible Heat, Freezing and Pull-Down Time</h3>
+      <p>Product load is often the most important variable in a facility that receives warm goods. A correct product calculation requires the mass entering during the design period, entry temperature, final storage temperature, product freezing point, specific heat above and below freezing, latent heat of fusion, and the time allowed for cooling. Product-specific data should be used wherever possible; food composition and water content vary.</p>
+      <ol>
+        <li><strong>Above-freezing sensible cooling:</strong> \(Q_1 = m c_1 (t_1-t_f)\) or to the required intermediate temperature above freezing.</li>
+        <li><strong>Freezing-point interval:</strong> account for cooling from entry temperature to the product's initial freezing point.</li>
+        <li><strong>Latent heat of freezing:</strong> \(Q_2 = m h_{if}\), where the latent heat depends on the amount of water that freezes.</li>
+        <li><strong>Below-freezing sensible cooling:</strong> \(Q_3 = m c_2 (t_f-t_s)\), where \(t_s\) is the final storage temperature.</li>
+      </ol>
+      <p>The total product energy is divided by the available pull-down time to obtain an average product cooling rate. The design must also consider whether product arrives uniformly or in batches. A large delivery arriving in a short interval can create a much higher peak than the same daily mass spread evenly over the day. ASHRAE describes these product stages and the importance of allotted cooling time in its refrigerated-facility load method. <a href="https://handbook.ashrae.org/handbooks/R26/SI/r26_ch24/r26_ch24_si.aspx" target="_blank" rel="noopener">Read the product-load method</a>.</p>
+      <p><strong>Practical limitation of this estimator:</strong> The product model is an estimate based on the inputs and default properties selected. It does not replace validated product enthalpy data, freezing curves, packaging airflow analysis, pallet-core pull-down tests or a batch-by-batch production schedule.</p>
 
-      <h3>Cooling Requirement Depends on Product Type</h3>
-      <p>Different products require different storage temperatures:</p>
+      <h3>Product Respiration and Storage Life</h3>
+      <p>Fresh fruits and vegetables continue to respire after harvest. Respiration generates heat, and the rate varies with commodity, cultivar, maturity, temperature, atmosphere and storage duration. Use commodity-specific respiration data at the intended storage temperature. Do not apply one fixed respiration factor to every fruit or vegetable. Product compatibility also matters: ethylene-producing and ethylene-sensitive commodities may require separate rooms or controlled storage arrangements.</p>
+      <p>Temperature management is only one part of product quality. Relative humidity, air velocity, packaging, sanitation, loading pattern, pre-cooling method and temperature uniformity influence moisture loss and shelf life. The room set point should follow the product specification rather than a generic “fruit” or “vegetable” label.</p>
+
+      <h3>Transmission Load: U-Value, Thermal Bridges and Solar Exposure</h3>
+      <p>The basic steady-state envelope calculation is \(Q = U \times A \times \Delta T\), where U is the overall heat-transfer coefficient in W/m²·K, A is the relevant area in m² and ΔT is the temperature difference in K. For a layered assembly, thermal resistances are combined in series, including the material layers and appropriate surface resistances. The inverse of total resistance gives the assembly U-value.</p>
+      <p>Core conductivity λ is not the same as complete panel U-value. A panel's actual performance depends on core thickness and conductivity, metal facings, joint geometry, cam-locks, fasteners, support members, edge details, ageing and workmanship. Linear and point thermal bridges can raise the real heat gain above a centre-of-panel calculation. Use tested or manufacturer-declared assembly data when available.</p>
+      <p>For roofs and sun-exposed walls, outdoor air temperature alone may not fully represent the driving condition. Solar absorptance, roof colour, shading, wind and roof build-up can affect the exterior surface temperature. A detailed design may use sol-air temperature or an hourly envelope model. This calculator's simplified temperature-difference method should therefore be treated as a preliminary estimate in strongly sun-exposed conditions.</p>
+      <p>Floor heat transfer is more complex than a simple wall-style U × A × ΔT calculation. Ground temperature varies with climate, depth, season, slab geometry, perimeter exposure, insulation continuity and operating history. Freezer floors also need careful assessment of ground freezing and frost-heave risk. Use a recognised ground-coupled floor method and specialist design for final floor insulation and frost protection.</p>
+
+      <h3>Insulation Selection: PUF/PUR, PIR, XPS and EPS</h3>
+      <p>Insulation selection should be based on declared thermal performance, moisture behaviour, mechanical strength, dimensional stability, fire classification of the complete assembly, joint detailing, temperature range, hygiene requirements and project specification—not thickness alone. Reference conductivity values are useful for early comparisons but are not product guarantees. Compare values at similar mean temperatures and according to comparable test methods.</p>
       <ul>
-        <li>Ice cream: -15°C to -25°C</li>
-        <li>Frozen meat: -18°C</li>
-        <li>Seafood: -25°C</li>
-        <li>Dairy: +2°C</li>
-        <li>Fruits &amp; vegetables: +1°C to +8°C</li>
-        <li>Bananas: +15°C to +20°C</li>
+        <li><strong>PUF / PUR:</strong> Commonly used in insulated panels due to low thermal conductivity and established panel manufacturing methods. Verify the declared aged conductivity and tested assembly performance.</li>
+        <li><strong>PIR:</strong> Often selected where thermal performance and fire behaviour are important. Fire performance is system-specific; a PIR label alone does not establish an assembly's fire rating.</li>
+        <li><strong>XPS:</strong> Closed-cell insulation often used where moisture resistance and compressive strength are relevant, including selected floor applications. Check long-term design values and compatibility.</li>
+        <li><strong>EPS:</strong> An economical insulation option for suitable applications. Check its thermal performance, moisture detailing, mechanical requirements and tested fire performance for the intended assembly.</li>
       </ul>
-      <p>Sandwich panel thickness, floor insulation, and door quality must all be selected according to the required temperature.</p>
+      <p>Panel thickness should be chosen from the required room temperature, design ambient, energy target, operating hours, panel U-value, thermal bridges and condensation-control strategy. A thickness recommendation from this calculator is indicative only; it is not a structural, fire or condensation design.</p>
 
-      <h3>Insulation: The Key to Reducing Load</h3>
-      <p>Insulation is your first line of defense against heat gain. The thicker the insulation, the lower the transmission load. For cold rooms, PUF/PIR sandwich panels are recommended:</p>
+      <h3>Infiltration, Door Openings and Humidity Load</h3>
+      <p>Every door opening can admit warm, moisture-laden air. The resulting load has two parts: sensible heat from the air-temperature difference and latent heat associated with the moisture that must be condensed or frozen out. In low-temperature rooms, moisture ingress can also create frost on evaporator coils, floors, door frames and products.</p>
+      <p>Air-change-per-hour (ACH) is a simplified way to approximate air exchange. It does not describe the full physics of a doorway. Actual doorway flow depends on opening dimensions, door-open duration, traffic frequency, pressure imbalance, temperature difference, wind, air curtains, strip curtains and room geometry. A detailed design may use doorway infiltration methods based on air exchange and moist-air enthalpy rather than a fixed ACH estimate.</p>
       <ul>
-        <li><strong>Chillers (0°C to +8°C):</strong> 75–100 mm panels</li>
-        <li><strong>Freezers (-15°C to -25°C):</strong> 125–150 mm panels</li>
-        <li><strong>Blast Freezers (-30°C to -40°C):</strong> 150–200 mm panels</li>
+        <li>Choose appropriately sized, fast-acting doors and keep opening time as short as practical.</li>
+        <li>Maintain door seals, closers, thresholds and dock interfaces.</li>
+        <li>Assess strip curtains, air curtains or vestibules where operationally suitable.</li>
+        <li>Manage pressure balance and provide a planned route for make-up air.</li>
+        <li>Control moisture sources and avoid unnecessary door openings during loading.</li>
       </ul>
-      <p>Floor insulation is equally important — for negative temperature rooms, the floor must be properly insulated using XPS, PUF board, or sandwich panels with a finishing sheet. Each additional 25 mm of PUF insulation typically reduces energy consumption by 8–12%.</p>
+      <p>The calculator's ACH and humidity inputs provide a preliminary estimate, not a detailed psychrometric doorway model. If door traffic is high, use measured operating data or a specialist infiltration calculation.</p>
 
-      <h3>Refrigeration Compressor – Choose Reliable Brands</h3>
-      <p>The compressor is the heart of the cold storage system. It must be in excellent condition and properly tested before installation. Some of the most trusted compressor brands globally include Bitzer (Germany), Copeland (USA), Danfoss, and Tecumseh. Never install a used or untested compressor for a critical cold room.</p>
+      <h3>Internal Loads: People, Lighting, Motors and Material Handling</h3>
+      <p>People release sensible heat and moisture. The rate depends on activity level, clothing and room temperature. Lighting contributes heat according to its electrical input and operating schedule. Motors, pumps, conveyors, forklifts and evaporator fans can add heat; the portion released inside the cold room depends on equipment location and motor arrangement. Include operating hours and diversity rather than assuming every item runs continuously at full rating.</p>
+      <p>Electric motors located inside the refrigerated space generally contribute most or all of their electrical losses and useful mechanical work to the room as heat, depending on where the work is performed. For equipment outside the room, only the heat that actually reaches the refrigerated space should be included. Avoid double-counting evaporator fan heat if it is already represented in the equipment-related allowance.</p>
 
-      <h3>Refrigerant Gas – Globally Recommended Options</h3>
+      <h3>Defrost, Drainage and Evaporator Performance</h3>
+      <p>Moisture freezes on low-temperature evaporator coils and progressively restricts airflow and heat transfer. Defrost may be off-cycle, electric, hot-gas or another manufacturer-approved method. The appropriate method and interval depend on coil temperature, humidity, infiltration, operating schedule, coil design and frost accumulation—not a universal six- or eight-hour timer.</p>
+      <p>Defrost energy can enter the refrigerated space directly or indirectly, depending on the method and equipment arrangement. Consider defrost duration, recovery time, drain-pan heaters, drain-line routing and the temperature rise of the room and product. Coordinate defrost controls with compressor operation and fan delay according to the equipment manufacturer's instructions.</p>
+      <p>Evaporator selection must consider capacity at the actual refrigerant, saturated evaporating temperature, air-on/air-off conditions, TD (temperature difference), fin spacing, airflow, room geometry and product sensitivity. High air velocity may dry exposed produce or create undesirable product temperature variation. Avoid directing discharge air into doorways or allowing racking to block return airflow.</p>
+
+      <h3>Refrigeration Capacity, Compressor HP and Electrical Input</h3>
+      <p>Cooling capacity, compressor shaft power and electrical input are different quantities. Cooling capacity is the heat removed from the refrigerated system. Compressor shaft power is the mechanical power required at the compressor shaft. Electrical input also includes motor and drive losses; total plant input may additionally include condenser fans, evaporator fans, pumps, controls and defrost equipment.</p>
+      <p>COP is the ratio of useful refrigeration effect to the relevant power input, but the boundary must be stated: compressor-only COP is not the same as whole-system COP. COP changes with evaporating temperature, condensing temperature, superheat, subcooling, refrigerant, compressor design, speed and part-load operation. A single assumed COP can provide a rough power estimate but cannot select a compressor.</p>
+      <p>Compressor selection must use manufacturer performance tables or selection software at the specified refrigerant, saturated suction temperature, saturated discharge/condensing condition, superheat, subcooling, voltage, frequency and operating envelope. Confirm capacity at the design point, not just the nominal HP or catalogue headline. Check motor current, starting method, unloading or variable-speed range, oil management, discharge temperature and allowable operating limits.</p>
+      <p><strong>Why HP-per-TR rules are unreliable:</strong> Two systems with the same TR can require different compressor power because their temperature lifts and efficiencies differ. Use the calculator's HP value as an indicative power-equivalent estimate only. It is not a compressor model recommendation or a guaranteed motor size.</p>
+
+      <h3>Evaporating Temperature, Condensing Temperature and Temperature Lift</h3>
+      <p>The room set point is not the refrigerant evaporating temperature. The evaporating temperature is normally below the air temperature entering the evaporator, with the difference influenced by coil design, airflow, load and required humidity control. Similarly, condensing temperature is not identical to outdoor dry-bulb temperature; it depends on condenser type, approach, airflow or water conditions, fouling and load.</p>
+      <p>The difference between condensing and evaporating saturation temperatures is commonly called temperature lift. A higher lift generally increases compressor work and reduces efficiency. Lowering the evaporating temperature to force faster room pull-down can increase power and may reduce compressor capacity. Raising condensing temperature through dirty coils or poor ventilation also increases power and stresses equipment.</p>
+      <p>Design the evaporator, compressor and condenser as a matched system. Verify both summer peak ambient conditions and realistic part-load operation. Allow adequate condenser clearance and airflow, and keep heat rejection away from fresh-air intakes and occupied areas.</p>
+
+      <h3>Refrigerant Choice and Safety Classification</h3>
+      <p>There is no universally best refrigerant for every cold store. Selection depends on required capacity and temperature range, refrigerant safety class, toxicity and flammability, global-warming impact, local regulations, equipment availability, service expertise, leak detection, ventilation, charge limits and lifecycle cost. Natural refrigerants such as ammonia (R-717) and carbon dioxide (R-744), as well as lower-GWP synthetic blends, each have application-specific benefits and engineering constraints.</p>
+      <p>Refrigerant safety classifications and system requirements must be checked against the current applicable standards and local law. ASHRAE Standard 34 classifies refrigerants; ASHRAE Standard 15 addresses safety requirements for many refrigeration systems but its scope excludes ammonia systems. Ammonia systems require the applicable ammonia-specific safety framework, including relevant IIAR standards and local regulations. OSHA also publishes a summary of US ammonia-refrigeration standards; that summary is not a substitute for the law in another country.</p>
+      <p>Useful reference points: <a href="https://www.ashrae.org/technical-resources/standards-and-guidelines/titles-purposes-and-scopes" target="_blank" rel="noopener">ASHRAE standards titles and scopes</a>; <a href="https://www.osha.gov/ammonia-refrigeration/standards" target="_blank" rel="noopener">OSHA ammonia refrigeration standards overview</a>; <a href="https://www.iiar.org/IIAR/iiar/Technology_and_Standards/Technology_and_Standards.aspx" target="_blank" rel="noopener">IIAR standards and technical resources</a>.</p>
+
+      <h3>Safety Factor, Design Margin and Redundancy</h3>
+      <p>A design margin is intended to cover identified uncertainty, not to compensate for missing inputs. A blanket margin can hide an incorrect product load, underestimated door infiltration, inaccurate panel U-value or unrealistic operating schedule. Document why a margin is used and avoid adding the same allowance twice.</p>
+      <p>Redundancy is a reliability decision, not simply a percentage added to cooling load. N+1 arrangements, multiple compressors, separate circuits, standby power, alarms and emergency response should be considered according to product criticality, allowable temperature excursion, repair time, inventory value and business continuity needs. Splitting capacity into two units does not automatically provide full standby capability.</p>
+
+      <h3>Cold Room Layout, Air Distribution and Product Loading</h3>
+      <p>Cold air must circulate around the stored product and return to the evaporator without short-circuiting. Keep manufacturer-required clearances around the coil, maintain return-air paths, avoid blocking ceiling or wall discharge, and provide practical aisle and service access. Racking height, pallet orientation, packaging and stacking density can create stagnant zones and temperature variation.</p>
+      <p>Do not place warm incoming product directly where it blocks evaporator airflow or heats already-cooled stock. Separate receiving, staging, pre-cooling and long-term storage activities where possible. Use temperature mapping or logger studies after commissioning to confirm that representative product locations achieve the required conditions.</p>
+
+      <h3>Condensation, Vapour Control and Freezer Floor Protection</h3>
+      <p>Warm humid air can condense on cold surfaces when the surface temperature falls below the surrounding air's dew point. A suitable vapour-control strategy, continuous insulation, sealed joints and correctly detailed penetrations help limit moisture migration into the envelope. Poorly sealed joints can lead to hidden condensation, corrosion, insulation degradation and hygiene issues.</p>
+      <p>Freezer floors require particular care. Inadequate ground heat control can allow subsoil freezing and frost heave, which can damage slabs and the building structure. Depending on the design, protection may include under-slab insulation, vapour barriers, perimeter insulation and a ventilated or heated subfloor system. The correct arrangement is climate-, soil- and project-specific and must be engineered rather than selected from a generic minimum thickness.</p>
+
+      <h3>Energy Efficiency and Operating Best Practices</h3>
       <ul>
-        <li><strong>R22:</strong> Older, widely used but being phased out.</li>
-        <li><strong>R404A:</strong> Popular for freezers but being replaced due to high GWP.</li>
-        <li><strong>R448A / R449A:</strong> Modern, low-GWP replacements for R404A — recommended for new installations.</li>
-        <li><strong>NH3 (Ammonia):</strong> For large industrial plants above 20 TR.</li>
-        <li><strong>CO2:</strong> Eco-friendly, growing in adoption.</li>
+        <li>Keep condenser and evaporator heat-transfer surfaces clean and maintain correct airflow.</li>
+        <li>Repair damaged panel joints, door gaskets, vapour seals and insulation discontinuities.</li>
+        <li>Use floating head-pressure or suction-pressure controls only where the system design and manufacturer permit.</li>
+        <li>Set defrost schedules from actual frost conditions and verify termination and fan-delay controls.</li>
+        <li>Use door alarms, rapid-closing doors and suitable traffic management to reduce infiltration.</li>
+        <li>Monitor room temperature, suction and discharge pressures, compressor runtime, energy use and alarm history.</li>
+        <li>Keep coils, condensers, drains and electrical equipment on a documented preventive-maintenance plan.</li>
+        <li>Review set points and pull-down schedules against product requirements; unnecessarily low room temperatures increase energy use.</li>
       </ul>
-      <p>For modern cold rooms, R448A or R449A is the best choice — environmentally friendly and efficient.</p>
+      <p>Energy savings depend on the original condition, climate, operating hours and system design. Avoid promising a fixed percentage saving without measured baseline data.</p>
 
-      <h3>Door Usage and Infiltration</h3>
-      <p>Every time a door opens, warm, moist air enters. Our calculator uses air changes per hour (ACH) to estimate infiltration:</p>
+      <h3>Commissioning, Monitoring and Temperature Validation</h3>
+      <p>Commissioning should verify refrigerant charge or system inventory, leak integrity, pressure controls, safety devices, defrost sequence, condensate drainage, fan operation, electrical protection, alarms and control set points. Record the design operating conditions and the manufacturer's approved limits. For critical storage, use calibrated temperature sensors and alarm escalation procedures.</p>
+      <p>Temperature mapping under representative loading and door-use conditions helps identify warm spots, poor airflow and recovery problems. A single controller sensor may not represent the warmest product location. Keep commissioning records, maintenance logs, calibration records and a response plan for power failure or refrigeration outage.</p>
+
+      <h3>Standards and Reference Framework</h3>
+      <p>Standards are not interchangeable, and their applicability depends on country, system type, occupancy, refrigerant, building use and authority having jurisdiction. The following are useful reference families for professional project review; always confirm the current edition, amendments and local adoption before relying on them:</p>
       <ul>
-        <li><strong>Low usage:</strong> 0.5 ACH</li>
-        <li><strong>Medium usage (standard commercial):</strong> 1.0 ACH</li>
-        <li><strong>Heavy usage (forklift traffic):</strong> 1.8 ACH</li>
+        <li><strong>ASHRAE Handbook — Refrigerated-Facility Loads and Refrigerated-Facility Design:</strong> engineering methods and guidance for transmission, product, internal, infiltration and equipment loads, plus facility design considerations.</li>
+        <li><strong>ANSI/ASHRAE Standard 15:</strong> safety requirements for refrigeration systems within its stated scope. Do not assume it covers ammonia systems.</li>
+        <li><strong>ANSI/ASHRAE Standard 34:</strong> refrigerant designation and safety classification, used with applicable refrigeration safety requirements.</li>
+        <li><strong>ISO 5149 series:</strong> safety and environmental requirements for refrigeration systems and heat pumps; check the relevant part and national adoption for the project.</li>
+        <li><strong>ANSI/IIAR standards:</strong> ammonia refrigeration design, installation, start-up, inspection, maintenance and operating practices, where applicable.</li>
+        <li><strong>Local building, fire, electrical, pressure equipment and occupational-safety rules:</strong> these remain essential and may impose requirements beyond international guidance.</li>
       </ul>
-      <p>For freezers, always install door heaters and PVC strip curtains to minimize infiltration.</p>
+      <p>This calculator is an educational preliminary estimator. It does not certify compliance with any standard, code, product test or insurer requirement. The project engineer must determine which editions and jurisdictional requirements apply.</p>
 
-      <h3>Indoor Unit Placement – Ideal Height</h3>
-      <p>The indoor unit (evaporator) should not be installed too close to the ceiling or too low on the wall. The ideal placement is about 75% of the wall height. This ensures proper air circulation and uniform temperature distribution throughout the room.</p>
+      <h3>Worked Example: How to Organise a Design Load Schedule</h3>
+      <p>For a hypothetical cold room, first record the internal dimensions and surface areas; then define the outdoor design condition, room set point and envelope construction. Next, establish the maximum daily product mass and entry-temperature profile, the product freezing point and properties, and the time available for pull-down. Add expected door traffic and moisture conditions, lighting, personnel and equipment schedules, and evaporator/defrost heat. Calculate each load separately, apply only justified allowances, and document the peak operating scenario.</p>
+      <p>The resulting schedule should show each component in W or kW, the assumptions behind it, its operating hours or duty cycle, and whether it is a peak or average value. Convert the final cooling duty to TR only after the load schedule is complete. Then select evaporators, compressors and condensers using manufacturer data at the actual design conditions. A worked example should teach the method; it should not be copied as a design value for a different facility.</p>
 
-      <h3>Safety Factor &amp; Redundancy</h3>
-      <p>Always include a safety factor of 15–25% to account for aging equipment, unexpected door openings, or future expansion. For critical storage (pharma, high-value), consider a redundant dual compressor setup.</p>
-
-      <h3>Real-World Example: 20 ft × 40 ft × 15 ft Freezer in Karachi</h3>
-      <p>Room temperature: -20°C. Ambient: 42°C.</p>
+      <h3>Common Engineering Mistakes to Avoid</h3>
       <ul>
-        <li><strong>Volume:</strong> 12,000 ft³</li>
-        <li><strong>Temperature difference:</strong> 62°C</li>
-        <li><strong>Suggested panel thickness:</strong> 125 mm PUF/PIR</li>
-        <li><strong>Estimated cooling load:</strong> 12–15 TR</li>
-        <li><strong>Recommended unit:</strong> Dual compressor split system with R448A</li>
-      </ul>
-
-      <h3>Standard Best Practices</h3>
-      <ul>
-        <li>Always add a safety factor of 15–25% on cooling load.</li>
-        <li>Use dual compressors for critical cold rooms above 10 TR.</li>
-        <li>Install door heaters for negative temperature rooms.</li>
-        <li>Use PVC strip curtains on all doors.</li>
-        <li>Provide proper drainage for defrost water.</li>
-        <li>Clean condenser coils quarterly.</li>
-        <li>Commission the system gradually — don't rush temperature pull-down.</li>
-      </ul>
-
-      <h3>Common Mistakes to Avoid</h3>
-      <ul>
-        <li><strong>Underestimating infiltration:</strong> Always add door heaters and strip curtains.</li>
-        <li><strong>Ignoring floor insulation:</strong> Cold room floors need minimum 100 mm insulation.</li>
-        <li><strong>Not considering product entry temperature:</strong> Products from outside need more cooling capacity.</li>
-        <li><strong>Choosing cheap refrigerants:</strong> R448A / R449A are more efficient and eco-friendly.</li>
-        <li><strong>Installing evaporator too close to ceiling:</strong> Reduces air circulation.</li>
+        <li>Using room volume alone to choose refrigeration capacity.</li>
+        <li>Assuming transmission is always a fixed percentage of total load.</li>
+        <li>Using core conductivity as if it were the complete panel U-value.</li>
+        <li>Ignoring the product's freezing point, latent heat, batch schedule or pull-down time.</li>
+        <li>Using ACH as a precise substitute for door-opening and psychrometric infiltration analysis.</li>
+        <li>Omitting floor heat gain, frost-heave protection, vapour control or thermal bridges.</li>
+        <li>Double-counting fan, motor or defrost heat—or omitting it because it is already included in a broad allowance.</li>
+        <li>Selecting compressor HP from TR alone without checking evaporating and condensing conditions.</li>
+        <li>Choosing a refrigerant based only on price or a generic “eco-friendly” label.</li>
+        <li>Assuming a suggested panel core or thickness automatically meets fire or building-code requirements.</li>
+        <li>Adding a large safety factor instead of correcting uncertain or missing design inputs.</li>
       </ul>
 
       <h3>Frequently Asked Questions</h3>
-      <p><strong>Q: What is the difference between a chiller and a freezer?</strong><br>A: Chillers maintain above 0°C (typically +1°C to +8°C). Freezers maintain below 0°C (typically -15°C to -25°C). Freezers need thicker insulation, door heaters, and floor insulation.</p>
-      <p><strong>Q: What does TR mean?</strong><br>A: 1 TR = 12,000 BTU/hr = 3.517 kW. It is the cooling required to freeze 1 ton of water into ice in 24 hours.</p>
-      <p><strong>Q: How often should I defrost?</strong><br>A: Modern systems auto-defrost every 6–8 hours. Manual defrosting is only needed on older systems.</p>
-      <p><strong>Q: Can I add more rooms to an existing system?</strong><br>A: No. Each cold room should have its own evaporator and dedicated or shared condensing unit sized correctly for its specific load.</p>
-      <p><strong>Q: How do I reduce my electricity bill?</strong><br>A: Clean condensers, replace worn gaskets, install strip curtains, and maintain proper insulation. Regular maintenance can reduce bills by 15–25%.</p>
-      <p><strong>Q: What's the ideal evaporator placement?</strong><br>A: About 75% of wall height for uniform air distribution.</p>
-      <p><strong>Q: Which refrigerant should I use for a new cold room?</strong><br>A: R448A or R449A — modern, low-GWP, and more efficient than legacy R404A.</p>
+      <p><strong>Q: Is cooling capacity the same as electrical power?</strong><br>A: No. Cooling capacity is heat removed; electrical input is the power consumed. COP links the two at a stated system boundary and operating condition.</p>
+      <p><strong>Q: Does 1 TR always require the same HP?</strong><br>A: No. Compressor power depends on refrigerant, evaporating and condensing temperatures, compressor efficiency and operating conditions. Use manufacturer performance data.</p>
+      <p><strong>Q: Why does product entry temperature matter so much?</strong><br>A: The refrigeration system must remove the heat from incoming goods within the required time. Warm product, freezing and batch arrivals can create substantial peak loads.</p>
+      <p><strong>Q: Is ACH accurate for every cold room?</strong><br>A: No. It is a simplified air-exchange assumption. High-traffic doors and pressure-driven flow need a more detailed doorway infiltration assessment.</p>
+      <p><strong>Q: Why is latent infiltration important?</strong><br>A: Moisture entering with warm air must be removed and may freeze on coils and surfaces. It can increase refrigeration load and defrost demand.</p>
+      <p><strong>Q: Should I always use a 15% safety factor?</strong><br>A: No universal percentage applies. Identify uncertainties and peak operating conditions, then document a justified margin without double-counting allowances.</p>
+      <p><strong>Q: Is 100 mm floor insulation enough for every freezer?</strong><br>A: No. Floor design depends on room temperature, soil and climate, slab construction, perimeter details, ground-freezing risk and the selected frost-protection method.</p>
+      <p><strong>Q: How often should the evaporator defrost?</strong><br>A: It depends on moisture load, coil conditions, operating hours and manufacturer design. Use a suitable control strategy and verify defrost termination and recovery.</p>
+      <p><strong>Q: Can I add several rooms to one refrigeration system?</strong><br>A: Sometimes. Room temperature levels, simultaneous peak loads, refrigerant circuit design, controls, oil return, isolation, redundancy and part-load performance must be evaluated.</p>
+      <p><strong>Q: Which refrigerant is best?</strong><br>A: There is no single best choice. Compare safety classification, regulations, GWP, efficiency, equipment availability, charge limits, service capability and lifecycle cost.</p>
+      <p><strong>Q: Does this calculator produce a certified design?</strong><br>A: No. It provides a preliminary estimate. Final design requires project-specific engineering, manufacturer selections, safety review and local-code verification.</p>
 
       <div class="gold-line">✅ This guide, combined with our free calculator, gives you a complete understanding of cooling load estimation — from theory to real-world sizing.</div>
     </div>
@@ -1027,6 +1130,7 @@ h3 { margin-bottom: 16px !important; }
     </div>
 
     <!-- DISCLAIMER — SILVER -->
+    <div class="coldmatrix-note" style="margin-top:22px;"><strong>Methodology &amp; standards framework:</strong> The calculation breakdown follows the component approach in the ASHRAE Handbook—Refrigerated-Facility Loads: transmission, product, internal, infiltration and equipment-related loads. Refrigeration-system safety, design, construction, installation and site classification must be assessed against the current applicable standards, including ISO 5149-2:2026 and ISO 5149-3:2026, plus local authority and insurer requirements. This estimator is not a full heat-balance model or a code-compliance assessment.</div>
     <div class="disclaimer-silver">
       <div class="inner">
         <strong>⚠️ Disclaimer:</strong> This tool provides <strong>preliminary estimates</strong> based on standard industry formulas and typical material properties. Results may vary due to local conditions, material grades, environmental factors, and project-specific requirements. Always consult a <strong>licensed engineer or qualified professional</strong> for final design, verification, and execution.
@@ -1044,6 +1148,9 @@ h3 { margin-bottom: 16px !important; }
 <span>By <a href="https://coldmatrixtools.com/author.html" style="color:#FFD700;font-weight:800;text-decoration:none;">Waseem Akhtar</a></span> <span aria-hidden="true" style="color:#8B98A5;">•</span> <span>Founder &amp; CEO, <strong style="color:#FFFFFF;font-weight:650;">Cold Matrix Advanced Solutions</strong></span> <span aria-hidden="true" style="color:#8B98A5;">•</span> <span>Reviewed &amp; Updated: <time class="cm-byline-date" datetime=""></time></span>
 </div>
 <script>(function(){var el=document.currentScript.previousElementSibling.querySelector('time.cm-byline-date');if(el){var d=new Date();el.dateTime=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');el.textContent=d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});}})();</script>
+
+
+
 
 <footer>
     <div style="margin-bottom:15px;">
@@ -1076,8 +1183,8 @@ h3 { margin-bottom: 16px !important; }
   <div id="leadModal" class="lead-modal-overlay">
     <div class="lead-modal">
       <button class="lead-modal-close" onclick="closeLeadModal()">×</button>
-      <h3>📥 Download Your Certified Technical Estimate</h3>
-      <p>Get a professional PDF report you can share with your team or investors. We'll also send you a copy by email.</p>
+      <h3>📥 Download Your Preliminary Cooling Load Report</h3>
+      <p>Generate a detailed preliminary calculation report. Your contact details may be submitted to ColdMatrix for project follow-up; the PDF downloads directly to your device. Email delivery of the PDF is not provided by this form.</p>
 
       <div class="lead-form">
         <input type="text" id="leadName" placeholder="Full Name *" required>
@@ -1088,7 +1195,7 @@ h3 { margin-bottom: 16px !important; }
           <input type="text" id="leadCountry" placeholder="Country" style="flex:1;">
         </div>
         <button class="btn-primary" onclick="submitLeadAndDownload()">📥 Download PDF Now</button>
-        <div class="privacy-note">🔒 We respect your privacy. Your data is only used to send your report and relevant project information.</div>
+        <div class="privacy-note">Your details are used to process this request and, where appropriate, respond to your project enquiry.</div>
       </div>
     </div>
   </div>
@@ -1217,27 +1324,83 @@ h3 { margin-bottom: 16px !important; }
       else return 200;
     }
 
-    function getSafeProductLoad(floorAreaFt2, prodType, dailyKg, roomTemp, entryTemp) {
-      if (dailyKg > 0) {
-        let deltaProd = Math.max(0, parseFloat(entryTemp) - parseFloat(roomTemp));
-        let sensibleLoad = (dailyKg * 3.5 * deltaProd) / 86400 * 1000;
-        let latentLoad = 0;
-        if (parseFloat(roomTemp) < 0 && parseFloat(entryTemp) > 0) {
-          latentLoad = (dailyKg * 230 * 1000) / 86400;
-        }
-        let respirationLoad = 0;
-        if (prodType === 'fruitveg') {
-          respirationLoad = dailyKg * 0.015;
-        }
-        return sensibleLoad + latentLoad + respirationLoad;
+    function getPanelUValue(thicknessMm, lambda) {
+      const d = thicknessMm / 1000, hi = 9.1, ho = 9.1;
+      return 1 / ((1 / hi) + (d / lambda) + (1 / ho));
+    }
+
+    function getProductLoad(floorAreaM2, prodType, dailyKg, roomTemp, entryTemp, hours) {
+      if (!(dailyKg > 0)) {
+        const indicativeWm2 = ['icecream','meat','fish'].includes(prodType) ? 323 : 161;
+        return { watts: floorAreaM2 * indicativeWm2, method: 'Indicative floor-area allowance; not a product pull-down calculation' };
       }
-      let loadPerFt2;
-      if (['icecream','meat','fish'].includes(prodType)) {
-        loadPerFt2 = 30;
-      } else {
-        loadPerFt2 = 15;
+      const cpAbove = Number(document.getElementById('productCpAbove').value);
+      const cpBelow = Number(document.getElementById('productCpBelow').value);
+      const freezePoint = Number(document.getElementById('productFreezePoint').value);
+      const latent = Number(document.getElementById('productLatentHeat').value);
+      if (!Number.isFinite(cpAbove) || cpAbove <= 0 || !Number.isFinite(cpBelow) || cpBelow <= 0 || !Number.isFinite(freezePoint) || !Number.isFinite(latent) || latent < 0 || latent > 400) throw new Error('Enter valid product specific heat, freezing point and latent heat values.');
+      let energyKJ = 0;
+      if (entryTemp > roomTemp) {
+        const aboveDrop = Math.max(0, entryTemp - Math.max(roomTemp, freezePoint));
+        const belowStart = Math.min(entryTemp, freezePoint);
+        const belowDrop = Math.max(0, belowStart - roomTemp);
+        energyKJ += dailyKg * cpAbove * aboveDrop;
+        if (entryTemp > freezePoint && roomTemp < freezePoint) energyKJ += dailyKg * latent;
+        energyKJ += dailyKg * cpBelow * belowDrop;
       }
-      return floorAreaFt2 * loadPerFt2;
+      const pullHours = Math.max(1, Math.min(24, hours));
+      let watts = energyKJ * 1000 / (pullHours * 3600);
+      if (prodType === 'fruitveg') watts += dailyKg * 0.015;
+      return { watts, method: 'Sensible + latent product pull-down over ' + pullHours + ' h/day' };
+    }
+
+    function validateGeometry() {
+      const vals = wallInputs.map(w => ({ l: Number(w.l.value), h: Number(w.h.value) }));
+      if (vals.some(v => !Number.isFinite(v.l) || !Number.isFinite(v.h) || v.l <= 0 || v.h <= 0)) return 'Enter positive lengths and heights for all four walls.';
+      const tol = currentUnit === 'ft' ? 0.5 : 0.15;
+      if (Math.abs(vals[0].l - vals[2].l) > tol || Math.abs(vals[1].l - vals[3].l) > tol) return 'This estimator assumes a rectangular room. Opposite wall lengths should match.';
+      const heights = vals.map(v => v.h);
+      if (Math.max(...heights) - Math.min(...heights) > tol) return 'Wall heights differ significantly. Verify the room geometry before calculating.';
+      return null;
+    }
+
+    function calculateLoadModel() {
+      const geometryError = validateGeometry(); if (geometryError) throw new Error(geometryError);
+      const roomTemp = Number(document.getElementById('roomTemp').value), amb = Number(document.getElementById('ambientTemp').value);
+      if (!Number.isFinite(roomTemp) || !Number.isFinite(amb) || amb <= roomTemp) throw new Error('Design ambient temperature must be higher than the required room temperature.');
+      const saf = Number(document.getElementById('safetyFactor').value), ach = Number(document.getElementById('airChanges').value);
+      const lambda = Number(document.getElementById('panelLambda').value), pullHours = Number(document.getElementById('productPullDownHours').value);
+      const dailyKg = Number(document.getElementById('dailyProductKg').value || 0), entryT = Number(document.getElementById('productEntryTemp').value);
+      const internalW = Number(document.getElementById('internalLoadW').value || 0), otherW = Number(document.getElementById('otherLoadW').value || 0);
+      const humidityG = Number(document.getElementById('humidityDelta').value || 0), floorTemp = Number(document.getElementById('floorTemp').value);
+      const floorU = Number(document.getElementById('floorUValue').value), equipFraction = Number(document.getElementById('equipmentFraction').value);
+      const cop = Number(document.getElementById('designCOP').value), motorEfficiency = Number(document.getElementById('motorEfficiency').value);
+      if (!Number.isFinite(saf) || saf < 0 || saf > 50) throw new Error('Safety factor must be between 0% and 50%.');
+      if (!Number.isFinite(ach) || ach < 0 || ach > 10) throw new Error('Equivalent air changes per hour must be between 0 and 10.');
+      if (!Number.isFinite(lambda) || lambda < 0.01 || lambda > 0.1) throw new Error('Core conductivity must be between 0.010 and 0.100 W/m·K.');
+      if (!Number.isFinite(dailyKg) || dailyKg < 0 || !Number.isFinite(entryT)) throw new Error('Check daily product mass and product entry temperature.');
+      if (!Number.isFinite(pullHours) || pullHours < 1 || pullHours > 24) throw new Error('Product pull-down time must be between 1 and 24 hours.');
+      if (!Number.isFinite(internalW) || internalW < 0 || !Number.isFinite(otherW) || otherW < 0 || !Number.isFinite(humidityG) || humidityG < 0 || humidityG > 30 || !Number.isFinite(floorTemp) || !Number.isFinite(floorU) || floorU < 0.05 || floorU > 5 || !Number.isFinite(equipFraction) || equipFraction < 0 || equipFraction > 50 || !Number.isFinite(cop) || cop < 0.5 || cop > 6 || !Number.isFinite(motorEfficiency) || motorEfficiency < 0.5 || motorEfficiency > 1) throw new Error('Check internal/other gains, humidity, floor assumptions, equipment allowance, COP and motor efficiency.');
+      const area = getThermalEnvelopeArea(), floorArea = getFloorArea(), volume = getVolumeEstimate();
+      const areaM2 = currentUnit === 'ft' ? area * 0.092903 : area;
+      const floorM2 = currentUnit === 'ft' ? floorArea * 0.092903 : floorArea;
+      const volumeM3 = currentUnit === 'ft' ? volume * 0.0283168 : volume;
+      const thickness = getSuggestedThickness(roomTemp), U = getPanelUValue(thickness, lambda), deltaT = amb - roomTemp;
+      const qWallRoof = U * areaM2 * deltaT;
+      const floorDelta = Math.max(0, floorTemp - roomTemp);
+      const qFloor = floorU * floorM2 * floorDelta;
+      const product = getProductLoad(floorM2, document.getElementById('productType').value, dailyKg, roomTemp, entryT, pullHours);
+      const rho = 1.2, cpAir = 1.006;
+      const qInfSensible = (ach * volumeM3 * rho * cpAir * deltaT / 3600) * 1000;
+      const qInfLatent = (ach * volumeM3 * rho / 3600) * (humidityG / 1000) * 2501 * 1000;
+      const net = qWallRoof + qFloor + product.watts + qInfSensible + qInfLatent + internalW + otherW;
+      const qEquipment = net * equipFraction / 100;
+      const qSafety = (net + qEquipment) * saf / 100;
+      const totalW = net + qEquipment + qSafety;
+      const totalKW = totalW / 1000, totalTR = totalW / 3516.852842, totalBTU = totalW * 3.412141633;
+      const compressorInputKW = totalKW / cop;
+      const autoHP = compressorInputKW * motorEfficiency / 0.746;
+      return { roomTemp, amb, deltaT, thickness, lambda, U, floorU, floorTemp, roomDimensions: wallInputs.map((w,i) => 'W' + (i+1) + ' ' + Number(w.l.value).toFixed(2) + ' × ' + Number(w.h.value).toFixed(2) + ' ' + currentUnit + (w.shared.checked ? ' (shared)' : '')).join('; '), coreType: document.getElementById('insulationPreset').value, productCpAbove: Number(document.getElementById('productCpAbove').value), productCpBelow: Number(document.getElementById('productCpBelow').value), productFreezePoint: Number(document.getElementById('productFreezePoint').value), productLatentHeat: Number(document.getElementById('productLatentHeat').value), areaM2, floorM2, volumeM3, qWallRoof, qFloor, qProduct: product.watts, productMethod: product.method, qInfSensible, qInfLatent, qInfiltration: qInfSensible + qInfLatent, qInternal: internalW, qOther: otherW, qEquipment, qSafety, totalW, totalKW, totalTR, totalBTU, compressorInputKW, autoHP, cop, motorEfficiency, dailyKg, entryT, pullHours, ach, saf, equipFraction, humidityG };
     }
 
     // ============ BULLETPROOF NEGATIVE TEMPERATURE HANDLING ============
@@ -1278,35 +1441,14 @@ h3 { margin-bottom: 16px !important; }
     }
 
     function updateSuggestion() {
-      let room = parseFloat(document.getElementById('roomTemp').value)||-20;
-      let amb = parseFloat(document.getElementById('ambientTemp').value)||45;
-      let thick = getSuggestedThickness(room);
-      document.getElementById('suggestedThickness').textContent = thick+'mm Panels';
-
-      let area = getThermalEnvelopeArea();
-      let vol = getVolumeEstimate();
-      let floorArea = getFloorArea();
-      if (area > 0 && vol > 0) {
-        let saf = parseFloat(document.getElementById('safetyFactor').value)||15;
-        let areaM2 = currentUnit === 'm' ? area : area * 0.092903;
-        let volM3 = currentUnit === 'm' ? vol : vol * 0.0283168;
-        let U = 0.022 / (thick/1000);
-        let deltaT = Math.max(10, amb - room);
-        let Qtrans = U * areaM2 * deltaT;
-        let dailyKg = parseFloat(document.getElementById('dailyProductKg').value)||0;
-        let entryT = document.getElementById('productEntryTemp').value||28;
-        let floorAreaFt2 = currentUnit === 'ft' ? floorArea : floorArea * 10.7639;
-        let Qprod = getSafeProductLoad(floorAreaFt2, document.getElementById('productType').value, dailyKg, room, entryT);
-        let ach = parseFloat(document.getElementById('airChanges').value) || 1.0;
-        let Qinf = (ach * volM3 * 1.2 * 1.006 * deltaT) / 3600 * 1000;
-        let subtotal = Qtrans + Qprod + Qinf;
-        let Qequip = subtotal * 0.15;
-        let totalW = (subtotal * (1 + saf/100)) + Qequip;
-        let TR = totalW / 3517;
-        let HP = Math.ceil(TR * 1.25);
-        document.getElementById('suggestedUnit').textContent = HP + ' HP / ' + TR.toFixed(1) + ' TR';
-      } else {
-        document.getElementById('suggestedUnit').textContent = '— HP / — TR';
+      const room = Number(document.getElementById('roomTemp').value);
+      const thickness = getSuggestedThickness(Number.isFinite(room) ? room : -20);
+      document.getElementById('suggestedThickness').textContent = thickness + ' mm panels (indicative)';
+      try {
+        const m = calculateLoadModel();
+        document.getElementById('suggestedUnit').textContent = m.autoHP.toFixed(1) + ' estimated shaft HP equivalent / ' + m.totalTR.toFixed(2) + ' TR calculated load';
+      } catch (e) {
+        document.getElementById('suggestedUnit').textContent = 'Complete valid inputs';
       }
     }
 
@@ -1353,7 +1495,7 @@ h3 { margin-bottom: 16px !important; }
 
     window.applySuggestion = function() {
       let u = document.getElementById('suggestedUnit').textContent;
-      let hpM = u.match(/(\d+)\s*HP/), trM = u.match(/(\d+\.?\d*)\s*TR/);
+      let hpM = u.match(/(\d+\.?\d*)\s*(?:estimated shaft HP equivalent|HP)/), trM = u.match(/(\d+\.?\d*)\s*TR/);
       if (hpM) document.getElementById('manualHP').value = hpM[1];
       if (trM) document.getElementById('manualTR').value = trM[1];
     };
@@ -1361,96 +1503,59 @@ h3 { margin-bottom: 16px !important; }
     window.updateFireSafetyDisplay = function() {
       const country = document.getElementById('countrySelect').value;
       const info = regionFireSafety[country] || regionFireSafety.OTHER;
-      document.getElementById('firePanelCore').value = info.core;
-      document.getElementById('fireSafetyNote').innerHTML = '<strong>🔥 Fire Safety:</strong> ' + info.note;
+      document.getElementById('firePanelCore').value = info.core + ' (indicative only)';
+      document.getElementById('fireSafetyNote').innerHTML = '<strong>🔥 Fire-safety design check:</strong> Region reference: ' + info.standard + '. This material suggestion is not proof that a product or assembly is approved, required or compliant. Verify the tested wall/roof assembly, fire classification, building use, height limits, insurer conditions and current local authority requirements.';
       document.getElementById('fireSafetyNote').style.display = 'block';
     };
 
     window.calculate = function() {
-      let thermalArea = getThermalEnvelopeArea();
-      let volumeEst = getVolumeEstimate();
-      let floorArea = getFloorArea();
-      if (thermalArea <= 0) {
-        alert('Please enter valid room dimensions.');
-        return;
-      }
-
-      let roomTemp = parseFloat(document.getElementById('roomTemp').value);
-      if (isNaN(roomTemp)) roomTemp = -20;
-      let thick = getSuggestedThickness(roomTemp);
-      document.getElementById('suggestedThickness').textContent = thick + 'mm Panels';
-
-      let amb = parseFloat(document.getElementById('ambientTemp').value);
-      if (isNaN(amb)) amb = 45;
-      let saf = parseFloat(document.getElementById('safetyFactor').value)||15;
-      let prodType = document.getElementById('productType').value;
-      let dailyKg = parseFloat(document.getElementById('dailyProductKg').value)||0;
-      let entryT = parseFloat(document.getElementById('productEntryTemp').value);
-      if (isNaN(entryT)) entryT = 28;
-
-      let areaM2 = currentUnit === 'ft' ? thermalArea * 0.092903 : thermalArea;
-      let volM3 = currentUnit === 'ft' ? volumeEst * 0.0283168 : volumeEst;
-      let deltaT = Math.max(10, amb - roomTemp);
-
-      let U = 0.022 / (thick/1000);
-      let Qtrans = U * areaM2 * deltaT;
-
-      let floorAreaFt2 = currentUnit === 'ft' ? floorArea : floorArea * 10.7639;
-      let Qprod = getSafeProductLoad(floorAreaFt2, prodType, dailyKg, roomTemp, entryT);
-
-      let ach = parseFloat(document.getElementById('airChanges').value) || 1.0;
-      let Qinf = (ach * volM3 * 1.2 * 1.006 * deltaT) / 3600 * 1000;
-
-      let subtotal = Qtrans + Qprod + Qinf;
-      let Qequip = subtotal * 0.15;
-      let totalW = (subtotal * (1 + saf/100)) + Qequip;
-
-      let autoTR = totalW / 3517;
-      let autoHP = Math.ceil(autoTR * 1.25);
-
-      let mHP = parseFloat(document.getElementById('manualHP').value);
-      let mTR = parseFloat(document.getElementById('manualTR').value);
-      let finalHP = autoHP, finalTR = autoTR;
-      if (!isNaN(mHP) && mHP>0) { finalHP = mHP; finalTR = isNaN(mTR)||mTR<=0 ? mHP/1.25 : mTR; }
-      else if (!isNaN(mTR) && mTR>0) { finalTR = mTR; finalHP = mTR*1.25; }
-
-      let dualMode = document.getElementById('dualCompressor').checked;
-      let unitDisplay = dualMode
-        ? '2 × ' + Math.ceil(finalHP/2) + ' HP / ' + (finalTR/2).toFixed(2) + ' TR each'
-        : finalHP + ' HP / ' + finalTR.toFixed(2) + ' TR';
-
-      let rateBasis = document.getElementById('rateBasis').value;
-      let amount = parseFloat(document.getElementById('rateAmount').value)||0;
-      let cost = 0;
-      if (rateBasis === 'tr') cost = finalTR * amount;
-      else if (rateBasis === 'hp') cost = finalHP * amount;
-      else cost = amount;
-
-      let currency = document.getElementById('currency').value;
-      let symbol = currencySymbols[currency] || 'Rs';
-
-      let volUnit = currentUnit === 'ft' ? 'ft³' : 'm³';
-      document.getElementById('sVolume').textContent = volumeEst.toFixed(2) + ' ' + volUnit;
-      document.getElementById('sDeltaT').textContent = deltaT.toFixed(0) + ' °C';
-      document.getElementById('sThickness').textContent = thick + ' mm';
-
-      document.getElementById('sTransLoad').textContent = (Qtrans/3517).toFixed(2) + ' TR';
-      document.getElementById('sProdLoad').textContent = (Qprod/3517).toFixed(2) + ' TR';
-      document.getElementById('sInfLoad').textContent = (Qinf/3517).toFixed(2) + ' TR';
-      document.getElementById('sEquipLoad').textContent = (Qequip/3517).toFixed(2) + ' TR';
-      document.getElementById('sSafetyLoad').textContent = ((subtotal * saf/100)/3517).toFixed(2) + ' TR';
-      document.getElementById('sRefLoad').textContent = autoTR.toFixed(2) + ' TR';
+      let m;
+      try { m = calculateLoadModel(); } catch (e) { alert(e.message); return false; }
+      const hpText = document.getElementById('manualHP').value.trim();
+      const trText = document.getElementById('manualTR').value.trim();
+      const manualHP = hpText === '' ? NaN : Number(hpText);
+      const manualTR = trText === '' ? NaN : Number(trText);
+      if ((hpText !== '' && (!Number.isFinite(manualHP) || manualHP <= 0)) || (trText !== '' && (!Number.isFinite(manualTR) || manualTR <= 0))) { alert('Manual HP and TR selections must be positive numbers.'); return false; }
+      if (Number.isFinite(manualTR) && manualTR < m.totalTR * 0.95 && !confirm('The manually selected refrigeration capacity is below the calculated load. Keep this undersized selection?')) return false;
+      const finalHP = Number.isFinite(manualHP) ? manualHP : m.autoHP;
+      const finalTR = Number.isFinite(manualTR) ? manualTR : m.totalTR;
+      const hpLabel = Number.isFinite(manualHP) ? 'manual' : 'estimated';
+      const trLabel = Number.isFinite(manualTR) ? 'manual' : 'calculated';
+      const dual = document.getElementById('dualCompressor').checked;
+      const unitDisplay = dual ? '2 × ' + (finalHP / 2).toFixed(2) + ' HP / ' + (finalTR / 2).toFixed(2) + ' TR each (50/50 split; not N+1 standby)' : finalHP.toFixed(2) + ' HP (' + hpLabel + ') / ' + finalTR.toFixed(2) + ' TR (' + trLabel + ')';
+      const rateBasis = document.getElementById('rateBasis').value;
+      const amount = Number(document.getElementById('rateAmount').value || 0);
+      if (!Number.isFinite(amount) || amount < 0) { alert('Enter a valid non-negative price amount.'); return false; }
+      const cost = rateBasis === 'tr' ? finalTR * amount : rateBasis === 'hp' ? finalHP * amount : amount;
+      const currency = document.getElementById('currency').value;
+      const symbol = currencySymbols[currency] || 'Rs';
+      const fmt = w => (w / 3516.852842).toFixed(2) + ' TR | ' + (w / 1000).toFixed(2) + ' kW';
+      const volumeDisplay = m.volumeM3.toFixed(2) + ' m³' + (currentUnit === 'ft' ? ' (' + (m.volumeM3 / 0.0283168).toFixed(2) + ' ft³)' : '');
+      document.getElementById('sVolume').textContent = volumeDisplay;
+      document.getElementById('sDeltaT').textContent = m.deltaT.toFixed(1) + ' K';
+      document.getElementById('sThickness').textContent = m.thickness + ' mm (indicative)';
+      document.getElementById('sTransLoad').textContent = fmt(m.qWallRoof);
+      document.getElementById('sFloorLoad').textContent = fmt(m.qFloor);
+      document.getElementById('sProdLoad').textContent = fmt(m.qProduct);
+      document.getElementById('sInfLoad').textContent = fmt(m.qInfiltration) + ' (S ' + (m.qInfSensible / 1000).toFixed(2) + ' / L ' + (m.qInfLatent / 1000).toFixed(2) + ' kW)';
+      document.getElementById('sInternalLoad').textContent = fmt(m.qInternal);
+      document.getElementById('sOtherLoad').textContent = fmt(m.qOther);
+      document.getElementById('sEquipLoad').textContent = fmt(m.qEquipment);
+      document.getElementById('sSafetyLoad').textContent = fmt(m.qSafety);
+      document.getElementById('sRefLoad').textContent = m.totalTR.toFixed(2) + ' TR';
+      document.getElementById('sCapacityUnits').textContent = m.totalKW.toFixed(2) + ' kW | ' + m.totalBTU.toFixed(0) + ' BTU/hr';
       document.getElementById('sUnit').textContent = unitDisplay;
       document.getElementById('sCost').textContent = symbol + ' ' + formatNum(cost);
-
+      window.lastCoolingCalculation = { ...m, finalHP, finalTR, unitDisplay, cost, currency, productType: document.getElementById('productType').selectedOptions[0].text, rateBasis, rateAmount: amount, fireCore: document.getElementById('firePanelCore').value };
       document.getElementById('resultCard').style.display = 'block';
-      document.getElementById('resultCard').scrollIntoView({behavior:'smooth'});
+      document.getElementById('resultCard').scrollIntoView({ behavior: 'smooth' });
+      return true;
     };
 
     /* Cosmetic count-up replay on the headline result — runs AFTER calculate()
        has already computed and set the real value. Does not alter any calculation. */
     window.calculateWithAnimation = function() {
-      calculate();
+      if (calculate() === false) return;
       var el = document.getElementById('sRefLoad');
       if (!el) return;
       var finalText = el.textContent;
@@ -1495,6 +1600,21 @@ h3 { margin-bottom: 16px !important; }
       document.getElementById('safetyFactor').value = 15;
       document.getElementById('dailyProductKg').value = '';
       document.getElementById('productEntryTemp').value = '28';
+      document.getElementById('insulationPreset').value = 'puf';
+      document.getElementById('panelLambda').value = 0.024;
+      document.getElementById('productPullDownHours').value = 18;
+      document.getElementById('productCpAbove').value = 3.7;
+      document.getElementById('productFreezePoint').value = -1.5;
+      document.getElementById('productLatentHeat').value = 250;
+      document.getElementById('productCpBelow').value = 1.9;
+      document.getElementById('internalLoadW').value = 0;
+      document.getElementById('humidityDelta').value = 5;
+      document.getElementById('floorTemp').value = 25;
+      document.getElementById('floorUValue').value = 0.35;
+      document.getElementById('otherLoadW').value = 0;
+      document.getElementById('equipmentFraction').value = 8;
+      document.getElementById('designCOP').value = 1.8;
+      document.getElementById('motorEfficiency').value = 0.90;
       document.getElementById('manualHP').value = '';
       document.getElementById('manualTR').value = '';
       document.getElementById('dualCompressor').checked = false;
@@ -1513,55 +1633,142 @@ h3 { margin-bottom: 16px !important; }
     };
 
     window.shareWhatsApp = function() {
-      let msg = '❄️ *Cooling Requirement Summary*%0A%0A' +
-        '📐 Volume: ' + document.getElementById('sVolume').textContent + '%0A' +
-        '🌡️ ΔT: ' + document.getElementById('sDeltaT').textContent + '%0A' +
-        '⚙️ Recommended Unit: ' + document.getElementById('sUnit').textContent + '%0A' +
-        '💰 Est. Cost: ' + document.getElementById('sCost').textContent + '%0A%0A' +
-        '🔗 coldmatrixtools.com';
-      window.open('https://wa.me/?text=' + msg, '_blank');
+      const m = window.lastCoolingCalculation;
+      if (!m) { alert('Please calculate first.'); return; }
+      const lines = [
+        '❄️ *COLDMATRIX — COOLING LOAD ESTIMATE*',
+        '*Total calculated load:* ' + m.totalTR.toFixed(2) + ' TR | ' + m.totalKW.toFixed(2) + ' kW | ' + m.totalBTU.toFixed(0) + ' BTU/hr',
+        '',
+        '*LOAD BREAKDOWN*',
+        'Wall / roof transmission: ' + (m.qWallRoof/1000).toFixed(2) + ' kW',
+        'Floor transmission: ' + (m.qFloor/1000).toFixed(2) + ' kW',
+        'Product cooling / freezing: ' + (m.qProduct/1000).toFixed(2) + ' kW',
+        'Infiltration sensible: ' + (m.qInfSensible/1000).toFixed(2) + ' kW',
+        'Infiltration latent estimate: ' + (m.qInfLatent/1000).toFixed(2) + ' kW',
+        'Internal heat gains: ' + (m.qInternal/1000).toFixed(2) + ' kW',
+        'Other heat gains: ' + (m.qOther/1000).toFixed(2) + ' kW',
+        'Equipment allowance: ' + (m.qEquipment/1000).toFixed(2) + ' kW',
+        'Design margin: ' + (m.qSafety/1000).toFixed(2) + ' kW',
+        '',
+        '*EQUIPMENT ESTIMATE*',
+        'Indicative motor-shaft equivalent: ' + m.autoHP.toFixed(2) + ' HP',
+        'Selected equipment: ' + m.unitDisplay,
+        'Estimated cost: ' + m.currency + ' ' + Number(m.cost).toLocaleString('en-US'),
+        '',
+        'Preliminary estimate only. Verify project conditions and manufacturer performance data before equipment selection.',
+        'coldmatrixtools.com'
+      ];
+      window.open('https://wa.me/?text=' + encodeURIComponent(lines.join('\n')), '_blank');
     };
 
-    window.downloadPDF = function() {
-      const resultCard = document.getElementById('resultCard');
-      html2canvas(resultCard, { scale: 2, backgroundColor: '#0B0F14', logging: false }).then(canvas => {
-        const imgData = canvas.toDataURL('image/jpeg', 0.92);
-        const { jsPDF } = window.jspdf;
-        const pdf = new jsPDF('p', 'mm', 'a4');
-        const imgWidth = 210;
-        const pageHeight = 297;
-        const imgHeight = (canvas.height * imgWidth) / canvas.width;
-        let heightLeft = imgHeight;
-        let position = 0;
-        pdf.addImage(imgData, 'JPEG', 0, position, imgWidth, imgHeight);
-        heightLeft -= pageHeight;
-        while (heightLeft > 0) {
-          position = heightLeft - imgHeight;
-          pdf.addPage();
-          pdf.addImage(imgData, 'JPEG', 0, position, imgWidth, imgHeight);
-          heightLeft -= pageHeight;
-        }
-        pdf.save('ColdMatrix_Cooling_Requirement_Report.pdf');
-      }).catch(() => alert('PDF generation failed. Please try JPG.'));
-    };
+    function buildCoolingPdf() {
+      const m = window.lastCoolingCalculation;
+      if (!m) { alert('Please calculate first.'); return null; }
+      if (!window.jspdf || !window.jspdf.jsPDF) { alert('PDF library did not load. Check your internet connection and try again.'); return null; }
+      const { jsPDF } = window.jspdf;
+      const doc = new jsPDF({ orientation: 'p', unit: 'mm', format: 'a4' });
+      const navy = [13, 27, 46], gold = [190, 148, 43], ink = [42, 52, 65];
+      const header = () => { doc.setFillColor(...navy); doc.rect(0, 0, 210, 18, 'F'); doc.setTextColor(255,255,255); doc.setFont('helvetica','bold'); doc.setFontSize(12); doc.text('COLDMATRIX | PRELIMINARY COOLING LOAD ESTIMATE', 14, 11); };
+      header();
+      doc.setTextColor(...ink); doc.setFont('helvetica','normal'); doc.setFontSize(9);
+      doc.text('Generated: ' + new Date().toLocaleString(), 14, 26);
+      doc.text('Product / application: ' + m.productType, 14, 32);
+      const inputRows = [
+        ['Room dimensions', m.roomDimensions], ['Wall / roof surface area', m.areaM2.toFixed(2) + ' m²'], ['Floor area', m.floorM2.toFixed(2) + ' m²'], ['Room volume', m.volumeM3.toFixed(2) + ' m³'], ['Room / design ambient', m.roomTemp + ' °C / ' + m.amb + ' °C'],
+        ['Design temperature difference', m.deltaT.toFixed(1) + ' K'], ['Suggested insulation thickness', m.thickness + ' mm (indicative)'],
+        ['Insulation core preset', m.coreType], ['Core conductivity', m.lambda.toFixed(3) + ' W/m·K'], ['Calculated wall / roof U-value', m.U.toFixed(3) + ' W/m²·K'],
+        ['Entered floor U-value', m.floorU.toFixed(3) + ' W/m²·K'], ['Floor / ground temperature', m.floorTemp.toFixed(1) + ' °C'],
+        ['Daily product throughput', m.dailyKg.toFixed(1) + ' kg/day'], ['Product entry temperature', m.entryT.toFixed(1) + ' °C'],
+        ['Product load method', m.productMethod], ['Product pull-down period', m.pullHours.toFixed(1) + ' h/day'], ['Product specific heat above / below freezing', m.productCpAbove.toFixed(2) + ' / ' + m.productCpBelow.toFixed(2) + ' kJ/kg·K'], ['Product freezing point / latent heat', m.productFreezePoint.toFixed(1) + ' °C / ' + m.productLatentHeat.toFixed(0) + ' kJ/kg'], ['Equivalent air changes', m.ach.toFixed(2) + ' ACH'],
+        ['Humidity ratio difference', m.humidityG.toFixed(1) + ' g/kg dry air'], ['Equipment-related allowance', m.equipFraction.toFixed(1) + '%'],
+        ['Design margin', m.saf.toFixed(1) + '%'], ['Overall system COP assumption', m.cop.toFixed(2)],
+        ['Motor efficiency assumption', (m.motorEfficiency * 100).toFixed(1) + '%']
+      ];
+      doc.autoTable({ startY: 38, head: [['Design input / assumption','Value']], body: inputRows, theme: 'striped', headStyles: { fillColor: gold, textColor: [20,25,30] }, styles: { fontSize: 8, cellPadding: 2.2, textColor: ink }, columnStyles: { 0: { cellWidth: 95, fontStyle: 'bold' }, 1: { cellWidth: 85 } }, margin: { left: 14, right: 14, top: 22, bottom: 18 }, didDrawPage: (data) => { if (doc.internal.getCurrentPageInfo().pageNumber > 1) header(); } });
+      let y = doc.lastAutoTable.finalY + 8;
+      if (y > 250) { doc.addPage(); header(); y = 27; }
+      doc.setFont('helvetica','bold'); doc.setFontSize(11); doc.setTextColor(...navy); doc.text('Cooling load calculation breakdown',14,y);
+      const loadRows = [
+        ['Wall / roof transmission', m.qWallRoof.toFixed(0) + ' W'], ['Floor transmission (simplified UA)', m.qFloor.toFixed(0) + ' W'],
+        ['Product cooling / freezing', m.qProduct.toFixed(0) + ' W'], ['Infiltration sensible', m.qInfSensible.toFixed(0) + ' W'],
+        ['Infiltration latent estimate', m.qInfLatent.toFixed(0) + ' W'], ['Internal heat gains', m.qInternal.toFixed(0) + ' W'],
+        ['Other gains (solar / bridges / pipework)', m.qOther.toFixed(0) + ' W'], ['Equipment-related allowance', m.qEquipment.toFixed(0) + ' W'],
+        ['Design margin', m.qSafety.toFixed(0) + ' W'], ['TOTAL CALCULATED COOLING LOAD', m.totalW.toFixed(0) + ' W | ' + m.totalKW.toFixed(2) + ' kW | ' + m.totalTR.toFixed(2) + ' TR | ' + m.totalBTU.toFixed(0) + ' BTU/hr']
+      ];
+      doc.autoTable({ startY: y + 4, head: [['Load component','Calculated load']], body: loadRows, theme: 'striped', headStyles: { fillColor: navy, textColor: [255,255,255] }, styles: { fontSize: 8.2, cellPadding: 2.5, textColor: ink }, columnStyles: { 0: { cellWidth: 95, fontStyle: 'bold' }, 1: { cellWidth: 85 } }, margin: { left: 14, right: 14, top: 22, bottom: 20 }, didDrawPage: (data) => { if (doc.internal.getCurrentPageInfo().pageNumber > 1) header(); } });
+      y = doc.lastAutoTable.finalY + 8;
+      if (y > 245) { doc.addPage(); header(); y = 28; }
+      doc.setFont('helvetica','bold'); doc.setFontSize(10); doc.setTextColor(...navy); doc.text('Equipment estimate and commercial summary',14,y);
+      const equipmentRows = [
+        ['Indicative motor-shaft HP equivalent', m.autoHP.toFixed(2) + ' HP'], ['Estimated system electrical input', m.compressorInputKW.toFixed(2) + ' kW'],
+        ['Selected equipment HP / capacity', m.unitDisplay], ['Estimated cost', String(m.currency) + ' ' + Number(m.cost).toLocaleString('en-US')],
+        ['Indicative fire-safety core', m.fireCore]
+      ];
+      doc.autoTable({ startY: y + 4, body: equipmentRows, theme: 'plain', styles: { fontSize: 8, cellPadding: 2.3, textColor: ink }, columnStyles: { 0: { cellWidth: 75, fontStyle: 'bold' }, 1: { cellWidth: 105 } }, margin: { left: 14, right: 14, top: 22, bottom: 22 }, didDrawPage: (data) => { if (doc.internal.getCurrentPageInfo().pageNumber > 1) header(); } });
+      y = doc.lastAutoTable.finalY + 7;
+      const disclaimer = 'PRELIMINARY ESTIMATE ONLY. Wall/roof transmission uses entered core conductivity, nominal still-air surface resistances and the indicative thickness rule. Floor load uses a separate user-entered U-value and simple UA method; it is not a full ground-coupled slab calculation. Product pull-down assumes uniform daily throughput and the entered specific heat, freezing point, latent heat and time. Infiltration uses equivalent ACH, constant air properties and an entered humidity-ratio difference; detailed doorway psychrometrics are not modelled. The equipment percentage is an allowance, not measured motor/fan load. Compressor selection must be checked against manufacturer capacity tables at actual evaporating/condensing conditions, refrigerant, superheat/subcooling and operating envelope. Verify project geometry, solar exposure, thermal bridges, door schedule, defrost, piping, local codes and fire-tested assemblies with a qualified refrigeration designer.';
+      const lines = doc.splitTextToSize(disclaimer,182);
+      if (y + lines.length * 3.8 > 278) { doc.addPage(); header(); y = 28; }
+      doc.setFont('helvetica','bold'); doc.setFontSize(8.5); doc.setTextColor(...gold); doc.text('ENGINEERING BASIS & LIMITATIONS',14,y);
+      doc.setFont('helvetica','normal'); doc.setFontSize(7.5); doc.setTextColor(...ink); doc.text(lines,14,y+5);
+      const pages = doc.internal.getNumberOfPages();
+      for (let i=1;i<=pages;i++) { doc.setPage(i); doc.setFont('helvetica','normal'); doc.setFontSize(7); doc.setTextColor(110); doc.text('ColdMatrix preliminary estimator | Verify with project-specific engineering and manufacturer data',14,289); doc.text('Page '+i+' of '+pages,196,289,{align:'right'}); }
+      return doc;
+    }
+    window.downloadPDF = function() { const doc = buildCoolingPdf(); if (doc) doc.save('ColdMatrix_Preliminary_Cooling_Load_Report.pdf'); };
 
-    window.downloadJPG = function() {
-      html2canvas(document.getElementById('resultCard'), { scale: 2, backgroundColor: '#0B0F14' }).then(canvas => {
-        let link = document.createElement('a');
-        link.download = 'ColdMatrix_Cooling_Requirement_Report.jpg';
-        link.href = canvas.toDataURL('image/jpeg', 0.92);
-        link.click();
-      }).catch(() => alert('Image generation failed.'));
-    };
-
-    window.downloadPNG = function() {
-      html2canvas(document.getElementById('resultCard'), { scale: 2, backgroundColor: '#0B0F14' }).then(canvas => {
-        let link = document.createElement('a');
-        link.download = 'ColdMatrix_Cooling_Requirement_Report.png';
-        link.href = canvas.toDataURL('image/png');
-        link.click();
-      }).catch(() => alert('Image generation failed.'));
-    };
+    function renderCoolingImage(type) {
+      const m = window.lastCoolingCalculation;
+      if (!m) { alert('Please calculate first.'); return; }
+      const box = document.createElement('div');
+      box.style.cssText = 'position:fixed;left:-12000px;top:0;width:794px;height:1123px;min-height:1123px;padding:38px 46px;overflow:hidden;box-sizing:border-box;background:linear-gradient(145deg,#F7F8FA,#E5EAF0 55%,#F8F9FB);color:#172235;font-family:Arial,sans-serif;';
+      const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      const row = (label,value) => '<tr><td style="padding:8px 10px;border-bottom:1px solid #D7DEE7;color:#475569;width:58%">'+esc(label)+'</td><td style="padding:8px 10px;border-bottom:1px solid #D7DEE7;color:#172235;font-weight:700;text-align:right">'+esc(value)+'</td></tr>';
+      const table = rows => '<table style="width:100%;border-collapse:collapse;font-size:13px;background:rgba(255,255,255,.72);border:1px solid #D5DCE5;border-radius:8px;overflow:hidden">'+rows.join('')+'</table>';
+      box.innerHTML =
+        '<div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:4px solid #D4AF37;padding-bottom:15px"><div><div style="font-size:17px;letter-spacing:3px;color:#9A7410;font-weight:900">❄ COLDMATRIX</div><h1 style="font-size:27px;line-height:1.15;margin:12px 0 5px;color:#172235">COOLING LOAD ESTIMATE</h1><div style="font-size:12px;color:#64748B">Preliminary engineering calculation report</div></div><div style="font-size:11px;color:#64748B;text-align:right">'+esc(new Date().toLocaleDateString())+'<br>Metric / SI basis</div></div>'+
+        '<div style="margin:20px 0;padding:18px 22px;background:linear-gradient(135deg,#FFF5CC,#E8EEF6);border:1px solid #C49A27;border-radius:12px"><div style="font-size:12px;color:#765600;font-weight:800;letter-spacing:1px">TOTAL CALCULATED COOLING LOAD</div><div style="font-size:39px;font-weight:900;color:#765600;margin:5px 0">'+m.totalTR.toFixed(2)+' TR</div><div style="font-size:18px;color:#172235;font-weight:800">'+m.totalKW.toFixed(2)+' kW &nbsp;|&nbsp; '+m.totalBTU.toFixed(0)+' BTU/hr</div></div>'+
+        '<h2 style="font-size:16px;color:#8A6500;margin:18px 0 8px">Room & design summary</h2>'+
+        table([
+          row('Room volume',m.volumeM3.toFixed(2)+' m³'),
+          row('Room / ambient temperature',m.roomTemp.toFixed(1)+' °C / '+m.amb.toFixed(1)+' °C'),
+          row('Design temperature difference',m.deltaT.toFixed(1)+' K'),
+          row('Suggested insulation thickness',m.thickness+' mm (indicative)'),
+          row('Core conductivity',m.lambda.toFixed(3)+' W/m·K'),
+          row('Calculated wall / roof U-value',m.U.toFixed(3)+' W/m²·K'),
+          row('Product load method',m.productMethod),
+          row('Equivalent air changes',m.ach.toFixed(2)+' ACH')
+        ])+
+        '<h2 style="font-size:16px;color:#8A6500;margin:18px 0 8px">Cooling load breakdown</h2>'+
+        table([
+          row('Wall / roof transmission',(m.qWallRoof/1000).toFixed(2)+' kW'),
+          row('Floor transmission',(m.qFloor/1000).toFixed(2)+' kW'),
+          row('Product cooling / freezing',(m.qProduct/1000).toFixed(2)+' kW'),
+          row('Infiltration — sensible',(m.qInfSensible/1000).toFixed(2)+' kW'),
+          row('Infiltration — latent estimate',(m.qInfLatent/1000).toFixed(2)+' kW'),
+          row('Internal heat gains',(m.qInternal/1000).toFixed(2)+' kW'),
+          row('Other heat gains',(m.qOther/1000).toFixed(2)+' kW'),
+          row('Equipment-related allowance',(m.qEquipment/1000).toFixed(2)+' kW'),
+          row('Design margin',(m.qSafety/1000).toFixed(2)+' kW'),
+          '<tr style="background:#FFF2C5"><td style="padding:11px 10px;font-weight:900;color:#765600">TOTAL COOLING LOAD</td><td style="padding:11px 10px;text-align:right;font-weight:900;color:#765600">'+m.totalKW.toFixed(2)+' kW / '+m.totalTR.toFixed(2)+' TR</td></tr>'
+        ])+
+        '<h2 style="font-size:16px;color:#8A6500;margin:18px 0 8px">Equipment & commercial estimate</h2>'+
+        table([
+          row('Indicative motor-shaft HP equivalent',m.autoHP.toFixed(2)+' HP'),
+          row('Estimated system electrical input',m.compressorInputKW.toFixed(2)+' kW'),
+          row('Selected equipment capacity',m.unitDisplay),
+          row('Estimated cost',m.currency+' '+Number(m.cost).toLocaleString('en-US'))
+        ])+
+        '<div style="margin-top:18px;padding:12px 14px;background:#EDF1F5;border-left:4px solid #C49A27;border-radius:5px;font-size:10.5px;line-height:1.45;color:#475569"><strong style="color:#172235">Engineering note:</strong> Preliminary estimate only. Verify room geometry, actual panel U-values, ground heat gain, product properties, door infiltration, humidity, thermal bridges, fan/defrost loads and equipment operating conditions. Compressor selection must be checked against manufacturer performance data at the specified evaporating and condensing conditions. Fire and building-code compliance requires verification of the tested assembly and local requirements.</div>'+
+        '<div style="margin-top:15px;border-top:1px solid #CBD5E1;padding-top:9px;display:flex;justify-content:space-between;font-size:10px;color:#64748B"><span>ColdMatrix Tools · Preliminary estimate</span><span>Page 1 / 1 · A4 portrait</span></div>';
+      document.body.appendChild(box);
+      html2canvas(box,{scale:2,backgroundColor:'#E9EDF2',useCORS:true}).then(canvas=>{
+        const a=document.createElement('a');a.download='ColdMatrix_Cooling_Load_A4.'+type;
+        a.href=canvas.toDataURL(type==='jpg'?'image/jpeg':'image/png',0.94);a.click();
+      }).catch(()=>alert('A4 image generation failed. Please use the A4 PDF export.')).finally(()=>box.remove());
+    }
+    window.downloadJPG = () => renderCoolingImage('jpg');
+    window.downloadPNG = () => renderCoolingImage('png');
 
     document.getElementById('productType').addEventListener('change', function() {
       let prod = this.value;
@@ -1572,7 +1779,15 @@ h3 { margin-bottom: 16px !important; }
       updateLiveStats(); updateSuggestion(); checkMinusAdvisories();
     });
 
-    document.querySelectorAll('#w1L,#w1H,#w2L,#w2H,#w3L,#w3H,#w4L,#w4H,#w1Shared,#w2Shared,#w3Shared,#w4Shared,#productType,#safetyFactor,#dailyProductKg,#productEntryTemp,#airChanges').forEach(el => {
+    window.applyInsulationPreset = function() {
+      const vals = { puf: 0.024, pir: 0.027, xps: 0.035, eps: 0.037 };
+      const key = document.getElementById('insulationPreset').value;
+      if (Object.prototype.hasOwnProperty.call(vals, key)) document.getElementById('panelLambda').value = vals[key].toFixed(3);
+      updateSuggestion();
+    };
+    document.getElementById('insulationPreset').addEventListener('change', applyInsulationPreset);
+
+    document.querySelectorAll('#w1L,#w1H,#w2L,#w2H,#w3L,#w3H,#w4L,#w4H,#w1Shared,#w2Shared,#w3Shared,#w4Shared,#productType,#safetyFactor,#dailyProductKg,#productEntryTemp,#airChanges,#panelLambda,#productPullDownHours,#productCpAbove,#productFreezePoint,#productLatentHeat,#productCpBelow,#internalLoadW,#humidityDelta,#floorTemp,#floorUValue,#otherLoadW,#equipmentFraction,#designCOP,#motorEfficiency').forEach(el => {
       el.addEventListener('input', function() { updateLiveStats(); updateSuggestion(); });
       el.addEventListener('change', function() { updateLiveStats(); updateSuggestion(); });
     });
@@ -1589,18 +1804,7 @@ h3 { margin-bottom: 16px !important; }
       updateSuggestion();
     });
 
-    document.getElementById('manualHP').addEventListener('input', function() {
-      if (document.activeElement !== document.getElementById('manualTR')) {
-        let hp = parseFloat(this.value);
-        if (!isNaN(hp) && hp > 0) document.getElementById('manualTR').value = (hp/1.25).toFixed(2);
-      }
-    });
-    document.getElementById('manualTR').addEventListener('input', function() {
-      if (document.activeElement !== document.getElementById('manualHP')) {
-        let tr = parseFloat(this.value);
-        if (!isNaN(tr) && tr > 0) document.getElementById('manualHP').value = (tr*1.25).toFixed(2);
-      }
-    });
+
 
     updateLiveStats();
     updateSuggestion();
@@ -1647,11 +1851,13 @@ h3 { margin-bottom: 16px !important; }
         coolingLoad: document.getElementById('sRefLoad').textContent,
         unit: document.getElementById('sUnit').textContent,
         cost: document.getElementById('sCost').textContent,
-        fireCore: document.getElementById('firePanelCore').value
+        fireCore: document.getElementById('firePanelCore').value,
+        calculation: window.lastCoolingCalculation || null
       };
 
+      let leadSubmitted = false;
       try {
-        await fetch('https://formsubmit.co/ajax/contact@coldmatrixtools.com', {
+        const leadResponse = await fetch('https://formsubmit.co/ajax/contact@coldmatrixtools.com', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
           body: JSON.stringify({
@@ -1665,12 +1871,15 @@ h3 { margin-bottom: 16px !important; }
             message: JSON.stringify(calcData)
           })
         });
+        const leadResult = await leadResponse.json().catch(() => ({ success: false }));
+        leadSubmitted = leadResponse.ok && leadResult.success !== false && leadResult.success !== 'false';
       } catch (e) {
-        console.warn('Lead delivery failed, but PDF still generated');
+        console.warn('Lead delivery could not be confirmed.');
       }
 
       generateCoolingPDF(leadData, calcData);
       closeLeadModal();
+      if (!leadSubmitted) alert('Your PDF was generated locally, but contact submission could not be confirmed.');
     };
 
     function generateCoolingPDF(leadData, calcData) {
@@ -1699,7 +1908,7 @@ h3 { margin-bottom: 16px !important; }
       doc.setFont("helvetica", "bold");
       doc.setFontSize(10);
       doc.setTextColor.apply(doc, TEXT_DARK);
-      doc.text("COOLING LOAD ESTIMATE REPORT", 200, 25, { align: "right" });
+      doc.text("PRELIMINARY COOLING LOAD REPORT", 200, 25, { align: "right" });
       doc.setFont("helvetica", "normal");
       doc.text('Date: ' + new Date().toLocaleDateString(), 200, 30, { align: "right" });
       doc.text('Ref ID: CM-' + Math.floor(100000 + Math.random() * 900000), 200, 35, { align: "right" });
@@ -1731,24 +1940,35 @@ h3 { margin-bottom: 16px !important; }
         margin: { left: 14 }
       });
 
+      let metricsStartY = doc.lastAutoTable.finalY + 12;
+      if (metricsStartY > 255) { doc.addPage(); metricsStartY = 24; }
       doc.setFont("helvetica", "bold");
       doc.setFontSize(12);
       doc.setTextColor.apply(doc, PRIMARY);
-      doc.text("2. Cooling Load Metrics", 14, doc.lastAutoTable.finalY + 12);
+      doc.text("2. Cooling Load Metrics", 14, metricsStartY);
 
       const metrics = [
         ["Parameter", "Value", "Notes"],
+        ["Room Dimensions", calcData.calculation ? calcData.calculation.roomDimensions : "—", "Entered wall lengths and heights"],
         ["Room Volume", calcData.volume, "Internal volume"],
         ["Temperature Difference", calcData.deltaT, "Ambient vs room"],
-        ["Suggested Panel Thickness", calcData.thickness, "Insulation requirement"],
-        ["Total Cooling Load", calcData.coolingLoad, "Thermal load (TR)"],
-        ["Recommended Unit", calcData.unit, "HP / TR"],
+        ["Suggested Panel Thickness", calcData.thickness, "Temperature-based indicative guide"],
+        ["Wall / roof transmission", calcData.calculation ? calcData.calculation.qWallRoof.toFixed(0) + " W" : "—", "U × A × ΔT"],
+        ["Floor transmission", calcData.calculation ? calcData.calculation.qFloor.toFixed(0) + " W" : "—", "Separate floor U-value; simplified UA"],
+        ["Product cooling / freezing", calcData.calculation ? calcData.calculation.qProduct.toFixed(0) + " W" : "—", calcData.calculation ? calcData.calculation.productMethod : "—"],
+        ["Infiltration sensible / latent", calcData.calculation ? calcData.calculation.qInfSensible.toFixed(0) + " / " + calcData.calculation.qInfLatent.toFixed(0) + " W" : "—", "Equivalent ACH estimate"],
+        ["Internal / other gains", calcData.calculation ? (calcData.calculation.qInternal + calcData.calculation.qOther).toFixed(0) + " W" : "—", "User-entered"],
+        ["Equipment allowance / safety margin", calcData.calculation ? calcData.calculation.qEquipment.toFixed(0) + " / " + calcData.calculation.qSafety.toFixed(0) + " W" : "—", "Entered percentages"],
+        ["Total Cooling Load", calcData.coolingLoad, calcData.calculation ? calcData.calculation.totalKW.toFixed(2) + " kW / " + calcData.calculation.totalBTU.toFixed(0) + " BTU/hr" : "Thermal load"],
+        ["Estimated motor-shaft HP equivalent", calcData.calculation ? calcData.calculation.autoHP.toFixed(2) + " HP" : "—", "COP / motor-efficiency assumption"],
+        ["Estimated system electrical input", calcData.calculation ? calcData.calculation.compressorInputKW.toFixed(2) + " kW" : "—", "Overall system COP assumption"],
+        ["Selected equipment", calcData.unit, "Manual / estimated values identified separately"],
         ["Estimated Cost", calcData.cost, "Project estimate"],
-        ["Fire Safety Core", calcData.fireCore, "Regional compliance"]
+        ["Indicative Panel Core", calcData.fireCore, "Not a code-compliance determination"]
       ];
 
       doc.autoTable({
-        startY: doc.lastAutoTable.finalY + 16,
+        startY: metricsStartY + 5,
         head: [metrics[0]],
         body: metrics.slice(1),
         theme: 'striped',
@@ -1759,23 +1979,31 @@ h3 { margin-bottom: 16px !important; }
           1: { cellWidth: 55 },
           2: { cellWidth: 50 }
         },
-        margin: { left: 14, right: 14 }
+        margin: { left: 14, right: 14, top: 18, bottom: 20 },
+        didDrawPage: () => {
+          if (doc.internal.getCurrentPageInfo().pageNumber > 1) {
+            doc.setFillColor.apply(doc, PRIMARY); doc.rect(0, 0, 210, 8, 'F');
+            doc.setFont('helvetica', 'bold'); doc.setFontSize(9); doc.setTextColor.apply(doc, WHITE);
+            doc.text('COLDMATRIX | PRELIMINARY COOLING LOAD REPORT', 14, 5.5);
+          }
+        }
       });
 
       let finalY = doc.lastAutoTable.finalY + 15;
+      if (finalY > 205) { doc.addPage(); finalY = 24; }
       doc.setFillColor.apply(doc, LIGHT_BG);
       doc.rect(14, finalY, 182, 28, 'F');
 
       doc.setFont("helvetica", "bold");
       doc.setFontSize(9);
       doc.setTextColor.apply(doc, SECONDARY);
-      doc.text("⚠️ ENGINEERING NOTICE:", 18, finalY + 6);
+      doc.text("ENGINEERING NOTICE:", 18, finalY + 6);
 
       doc.setFont("helvetica", "normal");
       doc.setFontSize(8);
       doc.setTextColor.apply(doc, TEXT_DARK);
       const splitDisclaimer = doc.splitTextToSize(
-        "This cooling load estimate is generated by ColdMatrix for preliminary planning only. Actual refrigeration system design must be verified by a licensed HVAC engineer.",
+        "This is a preliminary cooling-load estimate, not a certified design or compressor selection. Verify all assumptions, product properties, slab/soil heat gain, doorway infiltration, thermal bridges, manufacturer performance at design conditions and current local requirements with a qualified refrigeration designer. Refer to the ASHRAE Handbook Refrigerated-Facility Loads and applicable ISO 5149 editions for design and safety framework.",
         174
       );
       doc.text(splitDisclaimer, 18, finalY + 12);
@@ -1796,17 +2024,23 @@ h3 { margin-bottom: 16px !important; }
 
       doc.setFont("helvetica", "bold");
       doc.setTextColor.apply(doc, SECONDARY);
-      doc.text("📧 Global Desk: contact@coldmatrixtools.com", 14, finalY + 20);
-      doc.text("🌐 Office: Karachi, Pakistan", 14, finalY + 25);
+      doc.text("Global Desk: contact@coldmatrixtools.com", 14, finalY + 20);
+      doc.text("Office: Karachi, Pakistan", 14, finalY + 25);
 
-      doc.setFillColor.apply(doc, PRIMARY);
-      doc.rect(0, 287, 210, 10, 'F');
-      doc.setFont("helvetica", "normal");
-      doc.setFontSize(8);
-      doc.setTextColor.apply(doc, WHITE);
-      doc.text("ColdMatrix Advanced Solutions © 2026 | Automated Global Engineering Tools Infrastructure", 105, 293, { align: "center" });
+      const totalPages = doc.internal.getNumberOfPages();
+      for (let page = 1; page <= totalPages; page++) {
+        doc.setPage(page);
+        doc.setFillColor.apply(doc, PRIMARY);
+        doc.rect(0, 287, 210, 10, 'F');
+        doc.setFont("helvetica", "normal");
+        doc.setFontSize(8);
+        doc.setTextColor.apply(doc, WHITE);
+        doc.text("ColdMatrix Advanced Solutions | Preliminary Estimate", 105, 293, { align: "center" });
+        doc.setTextColor(120,120,120);
+        doc.text("Page " + page + " of " + totalPages, 196, 282, { align: "right" });
+      }
 
-      doc.save('ColdMatrix_Cooling_Estimate_' + leadData.name.replace(/\s+/g, '_') + '.pdf');
+      doc.save('ColdMatrix_Cooling_Estimate_' + leadData.name.replace(/[^a-z0-9_-]+/gi, '_') + '.pdf');
     }
   </script>
 
@@ -1878,13 +2112,18 @@ h3 { margin-bottom: 16px !important; }
 
   /* 3. Fix Sleek Install Button */
   .install-bar, #cmInstallBar {
-    width: 95% !important; max-width: 500px !important; margin: 20px auto !important;
-    padding: 12px 20px !important; border-radius: 50px !important; display: flex !important;
+    width: fit-content !important; max-width: calc(100% - 20px) !important; margin: 12px auto 16px !important;
+    padding: 8px 13px !important; border-radius: 40px !important; display: flex !important;
     flex-direction: row !important; justify-content: center !important; align-items: center !important;
-    gap: 12px !important; box-sizing: border-box !important; height: auto !important;
+    gap: 9px !important; box-sizing: border-box !important; height: auto !important;
+    white-space: nowrap !important; line-height: 1.15 !important;
   }
-  .install-bar { font-size: 0.85rem !important; font-weight: 700 !important; }
-  .install-bar button, #cmInstallBar button { padding: 6px 16px !important; font-size: 0.8rem !important; border-radius: 6px !important; white-space: nowrap !important; width: auto !important; height: auto !important; min-height: 30px !important; }
+  .install-bar { font-size: clamp(0.66rem,2.5vw,0.82rem) !important; font-weight: 800 !important; }
+  .install-bar button, #cmInstallBar button { padding: 5px 12px !important; font-size: 0.76rem !important; border-radius: 6px !important; white-space: nowrap !important; width: auto !important; height: auto !important; min-height: 28px !important; flex: 0 0 auto !important; }
+  @media(max-width:380px) {
+    .install-bar, #cmInstallBar { gap:6px !important; padding:7px 9px !important; font-size:0.64rem !important; }
+    .install-bar button, #cmInstallBar button { padding:4px 9px !important; font-size:0.7rem !important; }
+  }
 </style>
 
 <div id="cookie-notice">
